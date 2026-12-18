@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia Rápido de Regras — SWP PRM 03/004</title>
+<style>
+  :root{--verde:#2e7d32;--azul:#1565c0;--laranja:#e65100;--verm:#c62828;--cinza:#555;--borda:#d0d7de;--fundo:#f6f8fa}
+  *{box-sizing:border-box}
+  body{font-family:Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#222;line-height:1.45;font-size:15px;background:#fff}
+  header{background:#1b3a1b;color:#fff;padding:18px 24px}
+  header h1{margin:0;font-size:22px}
+  header p{margin:4px 0 0;opacity:.85;font-size:13px}
+  main{max-width:1000px;margin:0 auto;padding:16px 20px 60px}
+  .busca{position:sticky;top:0;background:#fff;padding:10px 0;z-index:5;border-bottom:1px solid var(--borda)}
+  .busca input{width:100%;padding:10px 12px;font-size:16px;border:2px solid var(--verde);border-radius:8px}
+  nav.indice{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+  nav.indice a{background:var(--fundo);border:1px solid var(--borda);border-radius:16px;padding:4px 12px;text-decoration:none;color:#1b3a1b;font-size:13px}
+  h2{color:#1b3a1b;border-bottom:3px solid #1b3a1b;padding-bottom:4px;margin-top:34px}
+  .card{border:1px solid var(--borda);border-left:6px solid var(--verde);border-radius:8px;padding:12px 16px;margin:12px 0;background:#fff;page-break-inside:avoid}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card.atencao{border-left-color:var(--laranja)}
+  .card.nao{border-left-color:var(--verm)}
+  .card.prm{border-left-color:var(--azul)}
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:10px;margin-right:4px;vertical-align:middle}
+  .sec{background:#e8f5e9;color:var(--verde)} .aux{background:#e3f2fd;color:var(--azul)} .del{background:#ede7f6;color:#4527a0}
+  .lanc{background:var(--fundo);border:1px dashed #999;border-radius:6px;padding:8px 12px;margin:8px 0;font-size:14px}
+  .lanc b{color:#1b3a1b}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;margin:10px 0}
+  th,td{border:1px solid var(--borda);padding:6px 8px;text-align:left;vertical-align:top}
+  th{background:#1b3a1b;color:#fff}
+  tr:nth-child(even) td{background:#fafafa}
+  .zero{color:var(--verm);font-weight:700}
+  .nota{font-size:13px;color:var(--cinza)}
+  ul{margin:4px 0 4px 18px;padding:0}
+  .fluxo{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0}
+  .fluxo span{padding:6px 10px;border-radius:6px;background:var(--fundo);border:1px solid var(--borda);font-weight:600;font-size:13px}
+  .oculto{display:none}
+  @media print{.busca,nav.indice{display:none} header{background:#fff;color:#000;border-bottom:3px solid #000} th{background:#ddd;color:#000} body{font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>📗 Guia Rápido de Regras — Sistema Web PRM (SWP)</h1>
+  <p>PRM 03/004 · para Secretários das JSM e equipe do PRM · versão de 18/12/2026 (rev. 2) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
+</header>
+<main>
+<div class="busca"><input id="q" type="search" placeholder="🔎 Digite para procurar (ex.: analógico, extravio, EXAR, 46 anos, mapa)…"></div>
+
+<p><span class="tag sec">SECRETÁRIO</span> o que a JSM faz &nbsp; <span class="tag aux">AUXILIAR/AUDITOR</span> o que o PRM confere &nbsp; <span class="tag del">DELEGADO</span> quem defere</p>
+
+<nav class="indice">
+  <a href="#t1">1. Como funciona</a><a href="#t2">2. Tabela de consulta rápida</a><a href="#t3">3. Casos do dia a dia</a>
+  <a href="#t4">4. O que conta (mapas e pró-labore)</a><a href="#t5">5. O que o sistema bloqueia ou avisa</a>
+  <a href="#t6">6. Prazos</a><a href="#t7">7. Mapas</a><a href="#t8">8. Novidades recentes</a>
+</nav>
+
+<!-- ================= 1 ================= -->
+<h2 id="t1">1. Como funciona</h2>
+<div class="card">
+  <h3>A regra de ouro</h3>
+  <ul>
+    <li><b>Primeiro no SERMIL, depois no SWP.</b> A cobrança é feita no SERMIL; o SWP registra o que foi feito.</li>
+    <li><b>Todo certificado emitido é lançado no SWP</b>, mesmo sem cobrança (forma <b>ISENTO</b>, valor zero). É assim que ele é contado.</li>
+    <li><b>Isenção não apaga o lançamento</b>: registra-se para a estatística e a confrontação com o SERMIL.</li>
+    <li><b>Nunca se exclui um lançamento.</b> Errado? O PRM corrige, pendencia ou indefere com o motivo nas Observações.</li>
+  </ul>
+</div>
+<div class="card">
+  <h3>Caminho de um lançamento</h3>
+  <div class="fluxo"><span>Recebido</span>➜<span>Em Análise</span>➜<span>Auditado</span>➜<span>Deferido ✔</span></div>
+  <p class="nota">Pelo caminho pode virar <b>Pendente</b> (falta algo — o motivo aparece nas Observações para o secretário corrigir) ou <b>Indeferido</b>.</p>
+  <table>
+    <tr><th>Quem</th><th>O que faz</th></tr>
+    <tr><td><span class="tag sec">SECRETÁRIO</span></td><td>Atende, cobra no SERMIL, abre o processo e lança no SWP. Acompanha o status em tempo real.</td></tr>
+    <tr><td><span class="tag aux">AUXILIAR/AUDITOR</span></td><td>Assume (Em Análise), confere no SERMIL, corrige, pendencia, indefere ou aprova (Auditado).</td></tr>
+    <tr><td><span class="tag del">DELEGADO</span></td><td>Assina no MAD e dá o <b>Deferido</b>. <b>Del Sv Mil</b> = CDI, CDSA, CI (e CAM). <b>Del Of Mob</b> = CR e CSM. Multas também são deferidas.</td></tr>
+  </table>
+</div>
+
+<!-- ================= 2 ================= -->
+<h2 id="t2">2. Tabela de consulta rápida — "como eu lanço?"</h2>
+<p class="nota">Fator = quantas vezes a taxa militar do trimestre. O sistema preenche amparo, fator e valor ao escolher o Motivo; confira.</p>
+<table>
+  <tr><th>Situação</th><th>Motivo no SWP</th><th>Tipo</th><th>Forma</th><th>Fator / Valor</th></tr>
+  <tr><td>Alistou-se <b>no prazo</b> (01/01–30/06 do ano dos 18)</td><td colspan="4"><b>Nada a lançar.</b> Vai pelo Rel 8129 no Alistamento Mensal.</td></tr>
+  <tr><td>Alistou-se <b>fora do prazo</b></td><td>Apresentar-se fora do prazo para alistamento (Nº 1 Art 176) + <b>data de nascimento</b></td><td>CAM</td><td>PIX/GRU/Cartão</td><td>1×</td></tr>
+  <tr><td>CDI 1ª via (excesso, B1, B2, K, S, MNT)</td><td>Requerer CDI (1ª e demais vias) (§2º Art 107)</td><td>CDI</td><td>PIX</td><td>1×</td></tr>
+  <tr><td><b>Cidadão apresentou CDI/CDSA ANALÓGICO</b> para trocar pelo digital</td><td>Requerer CDI (ou CDSA)</td><td>CDI / CDSA</td><td><b>ISENTO</b></td><td class="zero">Fator 1 · Unitário R$ 0,00</td></tr>
+  <tr><td>Extravio de certificado <b>DIGITAL</b></td><td colspan="4" class="zero">Nada se cobra e NADA se lança. 2ª via grátis em alistamento.eb.mil.br ou impressa pela JSM.</td></tr>
+  <tr><td>Extravio/inutilização de CDI, CI ou CDSA <b>analógico</b> (com B.O.)</td><td>2 lançamentos: Extravio… do CDI ou CDSA (Nº 1 Art 177) <b>+</b> Requerer do certificado novo. <b>CI</b> não tem cobrança de emissão: só se cobra o extravio.</td><td>o do certificado</td><td>PIX</td><td>3× + 1×</td></tr>
+  <tr><td>2º CDI/CDSA do mesmo RA no mesmo mês (refeito por erro de dado)</td><td>Isento de Pgto de Taxa, cfe Art 53 LSM (o sistema obriga a converter)</td><td>CDI / CDSA</td><td>ISENTO</td><td>R$ 0,00</td></tr>
+  <tr><td>CI 1ª via (incapaz na CS ou notoriedade publicada em BI)</td><td>Certificado de Isenção 1ª Via (Art 165)</td><td>CI</td><td>ISENTO</td><td>R$ 0,00 · data = da solicitação</td></tr>
+  <tr><td>Faltou à CS 1ª vez</td><td>Faltar à CS pela 1ª vez (Nº 2 Art 176)</td><td>CAM</td><td>PIX</td><td>1×</td></tr>
+  <tr><td>Faltou à CS 2ª vez</td><td>Nº 1 Art 178</td><td>CAM</td><td>PIX</td><td>5×</td></tr>
+  <tr><td>Faltou à CS 3ª vez em diante</td><td>Nº 2 Art 178</td><td>CAM</td><td>PIX</td><td>5× <b>cada</b> falta</td></tr>
+  <tr><td>EXAR entre 01/12 e 31/01</td><td>Só: Isento de Pgto de Taxa, cfe Art 53 LSM (novo CR/CSM)</td><td>CR / CSM</td><td>ISENTO</td><td>R$ 0,00</td></tr>
+  <tr><td>EXAR fora do prazo — <b>Praça</b></td><td>Deixar de apresentar-se no EXAR (Praças) (Nº 3 Art 176) <b>+</b> Isento Art 53 (novo CR)</td><td>CR</td><td>PIX</td><td>1× por ano faltado</td></tr>
+  <tr><td>EXAR fora do prazo — <b>Of R2</b></td><td>Deixar de apresentar-se no EXAR (Of R2) (Nº 3 Art 177) <b>+</b> Isento Art 53 (novo CSM)</td><td>CSM</td><td>PIX</td><td>3× por ano faltado</td></tr>
+  <tr><td>Extravio de CR/CSM <b>analógico</b></td><td>2 lançamentos: Extravio, inutilização ou alteração do CR/CSM (Nº 1 Art 177) <b>+</b> Isento de Pgto de Taxa, cfe Art 53 LSM (novo CR/CSM)</td><td>CR / CSM</td><td>PIX + ISENTO</td><td>3× + R$ 0,00 (digital: nada)</td></tr>
+</table>
+<p class="nota">No EXAR, escreva nas Observações que o pagamento foi efetivado (fé de ofício).</p>
+
+<!-- ================= 3 ================= -->
+<h2 id="t3">3. Casos do dia a dia</h2>
+
+<div class="card">
+  <h3>🔁 Cidadão trouxe o CDI analógico (papel) para trocar pelo digital</h3>
+  <p><span class="tag sec">SECRETÁRIO</span> Abre o processo no SERMIL <b>sem cobrança</b>. No SWP lança:</p>
+  <div class="lanc">Motivo <b>Requerer CDI (1ª e demais vias)</b> (ou Requerer CDSA) · Tipo <b>CDI</b> · Forma <b>ISENTO</b> · Fator <b>1</b> · Unitário <b>R$ 0,00</b></div>
+  <p><b>Por quê?</b> Assim o sistema <b>conta o certificado</b> assinado (mapas e pró-labore), mas <b>não conta valor financeiro</b>, porque nada foi cobrado do cidadão.</p>
+  <p><span class="tag aux">AUXILIAR</span> Confere: processo sem pagamento no SERMIL, forma ISENTO, valor zero, tipo CDI/CDSA.</p>
+</div>
+
+<div class="card">
+  <h3>📋 Alistamento fora do prazo (2º semestre ou classe anterior)</h3>
+  <p><span class="tag sec">SECRETÁRIO</span></p>
+  <ul>
+    <li>Pesquise o CPF no SERMIL (evitar <b>duplo alistamento</b>).</li>
+    <li>Cobre no SERMIL: <b>Cidadão › Pagamento de Taxas/Multas</b> (CPF + nome).</li>
+    <li>Só <b>depois da compensação</b> cadastre o cidadão no SERMIL.</li>
+    <li>Lance no SWP: Tipo <b>CAM</b>, motivo <b>Apresentar-se fora do prazo para alistamento</b>, com a <b>data de nascimento</b> (obrigatória).</li>
+    <li>Quem se alista de 01/07 a 31/12 <b>não</b> vai à CS deste ano: vai na do ano seguinte. <b>Não cobre Requerer CDI</b> (não passou pela CS).</li>
+    <li>Ele <b>não é refratário</b> só por se alistar atrasado.</li>
+  </ul>
+  <p><span class="tag aux">AUXILIAR</span> Confere 1× a taxa, motivo e amparo Nº 1 Art 176 e a data de nascimento.</p>
+</div>
+
+<div class="card atencao">
+  <h3>👤 Maior de 30 (completa 29 anos no ano do alistamento)</h3>
+  <ul>
+    <li><span class="tag sec">SECRETÁRIO</span> Cobra <b>só a multa de alistamento</b> (1×). Não vai à CS, não paga falta. O SWP marca "Maior de 30" sozinho.</li>
+    <li><span class="tag aux">AUXILIAR</span> Altera o evento no SERMIL para <b>Maior de 30</b> e avisa o secretário pelas Observações.</li>
+    <li><span class="tag sec">SECRETÁRIO</span> <b>Só depois disso</b> abre o processo e cobra o <b>Requerer CDI</b>, e lança no SWP.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>📄 CDI 1ª via</h3>
+  <p><span class="tag sec">SECRETÁRIO</span> Casos: excesso de contingente, B1, B2, K, S, residente em MNT.</p>
+  <ul>
+    <li>SERMIL: Informações › Processos › <b>Iniciar</b> · Tipo "Requer Certificado de Dispensa" · Status <b>JSM Pendente</b>.</li>
+    <li><b>Editar › Novo Pagamento</b> (fica vinculado ao processo) · Artigo "Art 107/2 – Requerer CDI" · preferir <b>PIX</b>.</li>
+    <li>Pagamento confirmado: status <b>PRM Pendente</b> + mensagem (requerimento, juramento à Bandeira, encaminhado). Marque "<b>Jurou à Bandeira</b>" ou informe que jurará depois.</li>
+    <li>O SERMIL cria o CDI sozinho ao compensar. Então lance no SWP: <b>Requerer CDI</b>, Tipo CDI.</li>
+  </ul>
+</div>
+
+<div class="card nao">
+  <h3>⛔ Requerer CDI de quem NÃO passou pela CS</h3>
+  <p>Não se cobra. Quem dispensa é o <b>Presidente da CS</b>. Exceções (o sistema só avisa): município não tributável, maior de 30, dispensado pela CS. <b>Em dúvida, consulte o PRM antes de cobrar.</b></p>
+</div>
+
+<div class="card">
+  <h3>🔍 Extravio de certificado</h3>
+  <ul>
+    <li><b>Digital</b>: nada cobrado, <b>nada lançado</b>. Entregue cópia ou oriente a baixar em alistamento.eb.mil.br.</li>
+    <li><b>Analógico</b> perdido, rasurado ou inutilizado: exige <b>Boletim de Ocorrência</b>. Cobra a multa de extravio (3×) <b>e</b> a taxa do certificado novo (Requerer CDI/CDSA; o CI não tem cobrança de emissão, só o extravio). São <b>2 lançamentos</b> no mesmo dia — o sistema aceita.</li>
+    <li>Confira no SERMIL se a multa de alistamento fora do prazo foi paga (Informações › Arrecadações). Alistamentos muito antigos (FAM sumária) podem não ter registro: consulte o PRM.</li>
+  </ul>
+  <p><span class="tag aux">AUXILIAR</span> Confere processo, B.O. anexado, 3× no Nº 1 Art 177 e a taxa do novo certificado.</p>
+</div>
+
+<div class="card">
+  <h3>🩺 Certificado de Isenção (CI)</h3>
+  <ul>
+    <li><b>Incapaz na CS</b> (CID do médico, evento B1/B2): processo no SERMIL → "PRM Pendente". No SWP: <b>Certificado de Isenção 1ª Via</b> (Art 165), Tipo CI, <b>ISENTO</b>, data da solicitação.</li>
+    <li><b>Notoriamente incapaz</b> (a pedido do cidadão): requerimento nos modelos da Portaria 326/2019 → processo SERMIL "Del Pendente" → <b>Processos Especiais</b> do SWP. O AuxPRM audita, o Delegado defere e sai Nota em <b>BI Regional</b>. Depois da publicação, o secretário gera o CI e lança pelo próprio Processo Especial (ISENTO).</li>
+    <li>CI <b>não tem taxa</b> e <b>não conta no pró-labore</b> (só estatística).</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>⚠️ Refratário (faltou à CS)</h3>
+  <ul>
+    <li>Use a <b>Calculadora de Taxas (Web)</b>: ela dá os amparos e valores certos.</li>
+    <li>1ª falta 1× · 2ª falta 5× · 3ª em diante 5× <b>cada</b>.</li>
+    <li>Faltas só são cobradas <b>até o ano em que completa 28 anos</b>. A partir do ano dos 29 = maior de 30, sem cobrança de falta.</li>
+    <li>Sem processo no SERMIL: cobra e lança <b>cada motivo em um lançamento</b>.</li>
+  </ul>
+</div>
+
+<div class="card prm">
+  <h3>🎖️ EXAR (apresentação anual do reservista)</h3>
+  <ul>
+    <li>Até 5 anos após a baixa. As 4 primeiras podem ser pela internet (exarnet.eb.mil.br); a <b>5ª é presencial</b> (OM ou JSM).</li>
+    <li><b>01/12 a 31/01</b>: sem multa. Lança só o <b>Isento de Pgto de Taxa, cfe Art 53 LSM</b>, Tipo CR/CSM, ISENTO.</li>
+    <li><b>Fora desse período</b>: Praça 1× (Nº 3 Art 176) ou Of R2 3× (Nº 3 Art 177) <b>por ano faltado</b> (ajuste a Qtd), Tipo CR/CSM, Observações com a fé de ofício do pagamento — <b>mais</b> o Art 53 do novo certificado.</li>
+    <li>O novo CR/CSM é <b>sempre</b> obrigatório após a apresentação (no prazo ou fora).</li>
+    <li>Cidadão de <b>outro município</b>: marque a caixa 🔀 (só CR/CSM). O campo <b>OM</b> é só informativo.</li>
+  </ul>
+  <p><span class="tag del">DELEGADO</span> Del Of Mob assina CR/CSM no MAD e defere.</p>
+</div>
+
+<div class="card">
+  <h3>🙏 CDSA (convicção religiosa, filosófica ou política) e Arrimo</h3>
+  <p>Vão por <b>Processo Especial</b> + publicação em BI Regional pelo AuxPRM do Del Sv Mil (como o CI por notoriedade). CDSA: motivo <b>Requerer CDSA</b> (§3º Art 43 RLPSA). Arrimo termina em CDI.</p>
+</div>
+
+<div class="card atencao">
+  <h3>👴 Desobrigado (46 anos ou mais no ano)</h3>
+  <ul>
+    <li>Não recebe certificado. Entregue <b>cópia da Declaração de Desobrigado</b> do PRM (botão 📄 no aviso do SWP e na Ajuda "?").</li>
+    <li>Regra atual: cobra os <b>atrasos</b> que constarem no SERMIL (faltas só até o ano dos 28). <b>Não</b> cobra emissão de CDI/CDSA/CI, salvo se ele <b>pedir o CDI</b>.</li>
+    <li>O <b>alistamento deve ser feito</b> e a multa de alistamento fora do prazo é <b>sempre</b> cobrada.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>🔀 Cidadão de outro município / transferido</h3>
+  <ul>
+    <li><b>CR/CSM</b>: marque "Cidadão vinculado a OUTRO município" e escolha o município (ou Fora do PRM). O valor sai dos seus totais (Obs 5 a) e vai para a JSM de vinculação (Obs 5 b).</li>
+    <li><b>CDI/CDSA/CI</b>: nunca em trânsito. <b>Transfira antes a vinculação no SERMIL</b> e lance normalmente — senão o Delegado não assina.</li>
+  </ul>
+</div>
+
+<!-- ================= 4 ================= -->
+<h2 id="t4">4. O que conta (mapas e pró-labore)</h2>
+<table>
+  <tr><th>Pergunta</th><th>Resposta</th></tr>
+  <tr><td>O valor financeiro conta em que mês?</td><td>No mês da <b>data do pagamento</b>.</td></tr>
+  <tr><td>O certificado conta em que mês?</td><td>No mês da <b>assinatura</b> (deferimento), como no SERMIL.</td></tr>
+  <tr><td>O que conta no pró-labore?</td><td><b>CAM</b> (no prazo pelo 8129; fora do prazo pelo lançamento), <b>CDI</b> e <b>CDSA</b>.</td></tr>
+  <tr><td>O que NÃO conta?</td><td>Tipo errado para o motivo; 2º certificado igual no mês (Art 53); <b>CI</b>.</td></tr>
+  <tr><td>CAM + CDI no mesmo mês?</td><td>Vale o certificado: o CAM deixa de contar (aparece "CAM invalidado").</td></tr>
+  <tr><td>Certificado com valor zero conta?</td><td><b>Sim</b> — é para isso que se lança com forma ISENTO (ex.: troca do analógico).</td></tr>
+  <tr><td>CR/CSM conta para o Del Of Mob?</td><td>Só pelo lançamento <b>Isento de Pgto de Taxa, Art 53</b>, Tipo CR/CSM, ISENTO.</td></tr>
+  <tr><td>Valor histórico muda com a nova taxa?</td><td>Não. O lançamento guarda o valor da época.</td></tr>
+</table>
+
+<!-- ================= 5 ================= -->
+<h2 id="t5">5. O que o sistema bloqueia ou avisa</h2>
+<table>
+  <tr><th>Situação</th><th>O que acontece</th><th>O que fazer</th></tr>
+  <tr><td>Mesma <b>taxa</b>, mesmo RA, mesmo mês</td><td>⛔ Bloqueia</td><td>Taxas diferentes podem (ex.: adiamento e depois Requerer CDI).</td></tr>
+  <tr><td><b>Multa</b> idêntica no mesmo dia</td><td>⛔ Bloqueia</td><td>Multas legítimas em dias diferentes podem (3ª e 4ª falta).</td></tr>
+  <tr><td>2º CDI/CDSA do RA no mês</td><td>⛔ Obriga converter para Art 53</td><td>Forma ISENTO. Se o cidadão já pagou: mantenha a forma e escreva "<b>Arrecadação cobrada incorretamente do cidadão.</b>" (sem devolução).</td></tr>
+  <tr><td>Tipo não combina com o motivo</td><td>⚠️ Avisa</td><td>Clique em Corrigir. Se salvar assim, <b>não conta</b>.</td></tr>
+  <tr><td>RA já tem lançamentos</td><td>🟧 Caixa laranja (qualquer JSM)</td><td>Só informa; prossiga se for lançamento diferente.</td></tr>
+  <tr><td>Nome preenchido pelo RA</td><td>Automático</td><td><b>Confira com o documento</b>.</td></tr>
+  <tr><td>Idade/falta fora da regra; 46+</td><td>⚠️ Só avisa</td><td>A cobrança já foi feita no SERMIL; confira e "lance mesmo assim" se correto.</td></tr>
+  <tr><td>Pagamento de <b>mês já fechado</b></td><td>⚠️ Avisa</td><td>Guarda a data real e entra no mapa do mês atual (coluna OBS). O mapa antigo não muda.</td></tr>
+  <tr><td>Editar lançamento de mês fechado</td><td>⛔ Bloqueia (exceto Admin)</td><td>Fazer lançamento de ajuste no mês atual.</td></tr>
+</table>
+
+<!-- ================= 6 ================= -->
+<h2 id="t6">6. Prazos</h2>
+<table>
+  <tr><th>O quê</th><th>Quando</th></tr>
+  <tr><td>Alistamento no prazo</td><td>01/01 a 30/06 do ano em que completa 18</td></tr>
+  <tr><td>Enviar Rel 8129 (Excel) — <b>mesmo zerado</b></td><td>Até o <b>2º dia útil</b> do mês. Sem ele o PRM não gera o seu mapa. No 2º semestre vem zerado (normal).</td></tr>
+  <tr><td>Assinar e enviar os mapas</td><td>Até o <b>dia 10</b> de cada mês</td></tr>
+  <tr><td>EXAR sem multa</td><td>01/12 a 31/01</td></tr>
+  <tr><td>Cobrança de falta à CS</td><td>Até o ano em que completa 28</td></tr>
+  <tr><td>Obrigação militar</td><td>Até 31/12 do ano em que completa 45</td></tr>
+</table>
+
+<!-- ================= 7 ================= -->
+<h2 id="t7">7. Mapas</h2>
+<div class="card">
+  <ul>
+    <li>Assine pelo botão <b>"Assinar no sistema"</b> (senha do SWP) ou baixe e assine no <b>gov.br sem imprimir</b>.</li>
+    <li>⛔ Recusados: mapa impresso e digitalizado, foto, "imprimir em PDF", planilha antiga, mapa de outra JSM/mês ou versão substituída.</li>
+    <li>Não apague o <b>código de origem</b> do rodapé.</li>
+    <li>Obs 5 a/b = valores de CR/CSM em trânsito. Coluna OBS = pagamento de mês já fechado.</li>
+  </ul>
+</div>
+
+<!-- ================= 8 ================= -->
+<h2 id="t8">8. Novidades recentes (resumo dos avisos)</h2>
+<table>
+  <tr><th>Desde</th><th>Novidade</th></tr>
+  <tr><td>dez/2026 (2.18)</td><td>Histórico de lançamentos e Auditoria carregam mais rápido.</td></tr>
+  <tr><td>nov/2026 (2.16.7)</td><td>Cidadão desobrigado (46+): aviso no lançamento + Declaração para baixar. Após "Salvar Lançamento" o botão mostra "Conferindo…": aguarde, não clique de novo.</td></tr>
+  <tr><td>nov/2026 (2.16.2)</td><td>Só são aceitos mapas gerados pelo SWP (código de origem).</td></tr>
+  <tr><td>nov/2026 (2.16.1)</td><td>Pagamento de mês fechado entra no mapa do mês atual.</td></tr>
+  <tr><td>nov/2026 (2.16)</td><td>Botão Ajuda "?" em todas as telas; taxa uma vez por RA no mês; nascimento só no alistamento fora do prazo; CR/CSM em trânsito (🔀); OM só informativa.</td></tr>
+  <tr><td>out/2026 (2.9–2.14)</td><td>Sininho com avisos obrigatórios ("Li e entendi") e lembrete por e-mail; assinatura de mapas no sistema; 8129 em Excel; listas com busca; nome pelo RA; uso no celular; bloqueio após 5 senhas erradas e sessão de 2 h.</td></tr>
+</table>
+<div class="card atencao">
+  <h3>📢 Recados permanentes do PRM</h3>
+  <ul>
+    <li>Atenção às <b>cobranças nos artigos certos</b> no SERMIL. Sempre que a cobrança for maior que o normal, fale com o PRM antes.</li>
+    <li>Durante a CS, estejam presentes para resolver: multas não cobradas, faltas aos agendamentos e Requerer CDI dos dispensados.</li>
+    <li>Em dúvida, <b>antes de tomar uma decisão</b>, contate o PRM (WhatsApp) ou use a Ajuda "?" e o Manual no menu.</li>
+  </ul>
+</div>
+
+<p class="nota">Fontes: Registro de Regras de Negócio do SWP (R01–R47), Manual do Secretário V2.16.7, casos confirmados pelo Chefe do PRM (05/11/2026) e avisos/novidades publicados no sistema. Valores em "×" = múltiplos da taxa militar vigente no trimestre.</p>
+</main>
+<script>
+const q=document.getElementById('q');
+q.addEventListener('input',()=>{const t=q.value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+ document.querySelectorAll('.card, table tr').forEach(el=>{ if(el.querySelector('th')){return;}
+  const s=el.textContent.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  el.classList.toggle('oculto', t && !s.includes(t)); });});
+</script>
+</body>
+</html>
