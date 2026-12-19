@@ -42,7 +42,7 @@
 <body>
 <header>
   <h1>📗 Guia Rápido de Regras — Sistema Web PRM (SWP)</h1>
-  <p>PRM 03/004 · para Secretários das JSM e equipe do PRM · versão de 18/12/2026 (rev. 4) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
+  <p>PRM 03/004 · para Secretários das JSM e equipe do PRM · versão de 19/12/2026 (rev. 6) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
 </header>
 <main>
 <div class="busca"><input id="q" type="search" placeholder="🔎 Digite para procurar (ex.: analógico, extravio, EXAR, 46 anos, mapa)…"></div>
@@ -211,7 +211,7 @@
   <ul>
     <li><b>CR/CSM</b>: marque "Cidadão vinculado a OUTRO município" e escolha o município (ou Fora do PRM). O valor sai dos seus totais (Obs 5 a) e vai para a JSM de vinculação (Obs 5 b).</li>
     <li><b>CDI/CDSA/CI</b>: nunca em trânsito. <b>Transfira antes a vinculação no SERMIL</b> e lance normalmente — senão o Delegado não assina.</li>
-    <li><b>Transferi a vinculação no SERMIL</b> <span class="tag">SECRETÁRIO</span> (em implantação — V2.20.2): informe no SWP em <b>Transferência de vinculação</b> (RA, nome, data no SERMIL, JSM de origem ou "Fora do PRM", e a caixa de fé de ofício "comprovou residência"). O PRM aprova e os lançamentos do <b>mês corrente</b> do cidadão passam para a sua JSM; meses fechados não mudam. O auditor pode <b>devolver</b> (RA ou origem errados). Se o Delegado indeferir, tudo volta como estava (inclusive os mapas, restaurados da lixeira do Drive).</li>
+    <li><b>Transferi a vinculação no SERMIL</b> <span class="tag">SECRETÁRIO</span> (desde a V2.20.2): informe no SWP em <b>Transferência de vinculação</b> (RA, nome, data no SERMIL, JSM de origem ou "Fora do PRM", e a caixa de fé de ofício "comprovou residência"). O PRM aprova e os lançamentos do <b>mês corrente</b> do cidadão passam para a sua JSM; meses fechados não mudam. O auditor pode <b>devolver</b> (RA ou origem errados). Se o Delegado indeferir, tudo volta como estava (inclusive os mapas, restaurados da lixeira do Drive).</li>
   </ul>
 </div>
 
@@ -230,6 +230,22 @@
   <ul>
     <li>Menu <b>Histórico de lançamentos</b>: busque pelo RA, nome ou período e veja quem lançou, auditou, deferiu, editou e corrigiu, com data e hora. Exporta PDF. O secretário vê só a própria JSM.</li>
     <li>Edição feita <b>direto na aba dados</b> (PRM): a planilha pede as <b>iniciais</b> (valem 30 min) e registra antes → depois.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>🔑 Recebi senha temporária <span class="tag">SECRETÁRIO</span> <span class="tag">AUXILIAR</span></h3>
+  <ul>
+    <li>Entre com o e-mail e a senha temporária: o sistema pede <b>uma senha nova</b> (8 caracteres ou mais, com letras e números) antes de qualquer outro aviso. Os avisos e novidades aparecem logo depois (desde a V2.20.3).</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>🧭 Implantar o SWP em outro PRM <span class="tag">PRM</span></h3>
+  <ul>
+    <li>Página <b>/implantar/</b> no GitHub: lista do que ter em mãos (PRM, cidade, <b>Tipo do PRM</b>, Delegado Chefe, JSM e dados do PCA).</li>
+    <li><b>Tipo do PRM (I a IV)</b> conta os <b>Delegados do Sv Mil</b>, não as delegacias: um Delegado pode ter várias delegacias e JSM. O 03/004 é Tipo I.</li>
+    <li>O PRM novo nasce do <b>modelo swp_prm0X-00X</b>, com o código igual ao do 03/004 e o Calendário DSM do ano. Ordem das atualizações: <b>cópia de teste → produção → modelo</b>.</li>
   </ul>
 </div>
 
@@ -289,6 +305,8 @@
 <h2 id="t8">8. Novidades recentes (resumo dos avisos)</h2>
 <table>
   <tr><th>Desde</th><th>Novidade</th></tr>
+  <tr><td>dez/2026 (2.20.3)</td><td>Troca de senha temporária antes dos avisos; Assistente de implantação pede o Tipo do PRM e os dados do PCA.</td></tr>
+  <tr><td>dez/2026 (2.20.2)</td><td>Transferência de vinculação: o secretário informa ao PRM o cidadão transferido no SERMIL (busca e páginas na tela).</td></tr>
   <tr><td>dez/2026 (2.20)</td><td>PRM: menu Recursos (NC, NE/OB/DARF, saldos, Gerar PCA) e Calendário de Obrigações da DSM 2027 com aviso no sininho e por e-mail até marcar Cumprida.</td></tr>
   <tr><td>dez/2026 (2.19)</td><td>Histórico de lançamentos para todos; PRM corrige JSM lançada errada (Editar Registro Deferido, ciente do Delegado); edição na planilha com iniciais.</td></tr>
   <tr><td>dez/2026 (2.18)</td><td>Histórico de lançamentos e Auditoria carregam mais rápido.</td></tr>
