@@ -42,7 +42,7 @@
 <body>
 <header>
   <h1>📗 Guia Rápido de Regras — Sistema Web PRM (SWP)</h1>
-  <p>PRM 03/004 · para Secretários das JSM e equipe do PRM · versão de 18/12/2026 (rev. 3) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
+  <p>PRM 03/004 · para Secretários das JSM e equipe do PRM · versão de 18/12/2026 (rev. 4) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
 </header>
 <main>
 <div class="busca"><input id="q" type="search" placeholder="🔎 Digite para procurar (ex.: analógico, extravio, EXAR, 46 anos, mapa)…"></div>
@@ -211,6 +211,25 @@
   <ul>
     <li><b>CR/CSM</b>: marque "Cidadão vinculado a OUTRO município" e escolha o município (ou Fora do PRM). O valor sai dos seus totais (Obs 5 a) e vai para a JSM de vinculação (Obs 5 b).</li>
     <li><b>CDI/CDSA/CI</b>: nunca em trânsito. <b>Transfira antes a vinculação no SERMIL</b> e lance normalmente — senão o Delegado não assina.</li>
+    <li><b>Transferi a vinculação no SERMIL</b> <span class="tag">SECRETÁRIO</span> (em implantação — V2.20.2): informe no SWP em <b>Transferência de vinculação</b> (RA, nome, data no SERMIL, JSM de origem ou "Fora do PRM", e a caixa de fé de ofício "comprovou residência"). O PRM aprova e os lançamentos do <b>mês corrente</b> do cidadão passam para a sua JSM; meses fechados não mudam. O auditor pode <b>devolver</b> (RA ou origem errados). Se o Delegado indeferir, tudo volta como estava (inclusive os mapas, restaurados da lixeira do Drive).</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>✏️ JSM lançada errada <span class="tag">AUXILIAR</span> <span class="tag">DELEGADO</span></h3>
+  <ul>
+    <li>Só no <b>mês do erro</b>: Auditoria › marque <b>Editar Registro Deferido</b>, informe o RA, <b>Buscar registro</b> › <b>Corrigir JSM</b>, com justificativa.</li>
+    <li>O lançamento <b>continua Deferido</b>; o <b>Delegado dá o ciente</b> no quadro roxo da Auditoria.</li>
+    <li>Se já havia mapas das duas JSM no mês: vão para a lixeira do Drive, o <b>auditor gera de novo</b> e as JSM recebem aviso automático para <b>assinar de novo</b>.</li>
+    <li>Não confundir com transferência de vinculação (cidadão mudou de município).</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>🕓 Quem fez o quê no lançamento? <span class="tag">SECRETÁRIO</span> <span class="tag">AUXILIAR</span></h3>
+  <ul>
+    <li>Menu <b>Histórico de lançamentos</b>: busque pelo RA, nome ou período e veja quem lançou, auditou, deferiu, editou e corrigiu, com data e hora. Exporta PDF. O secretário vê só a própria JSM.</li>
+    <li>Edição feita <b>direto na aba dados</b> (PRM): a planilha pede as <b>iniciais</b> (valem 30 min) e registra antes → depois.</li>
   </ul>
 </div>
 
@@ -270,6 +289,8 @@
 <h2 id="t8">8. Novidades recentes (resumo dos avisos)</h2>
 <table>
   <tr><th>Desde</th><th>Novidade</th></tr>
+  <tr><td>dez/2026 (2.20)</td><td>PRM: menu Recursos (NC, NE/OB/DARF, saldos, Gerar PCA) e Calendário de Obrigações da DSM 2027 com aviso no sininho e por e-mail até marcar Cumprida.</td></tr>
+  <tr><td>dez/2026 (2.19)</td><td>Histórico de lançamentos para todos; PRM corrige JSM lançada errada (Editar Registro Deferido, ciente do Delegado); edição na planilha com iniciais.</td></tr>
   <tr><td>dez/2026 (2.18)</td><td>Histórico de lançamentos e Auditoria carregam mais rápido.</td></tr>
   <tr><td>nov/2026 (2.16.7)</td><td>Cidadão desobrigado (46+): aviso no lançamento + Declaração para baixar. Após "Salvar Lançamento" o botão mostra "Conferindo…": aguarde, não clique de novo.</td></tr>
   <tr><td>nov/2026 (2.16.2)</td><td>Só são aceitos mapas gerados pelo SWP (código de origem).</td></tr>
