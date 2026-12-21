@@ -37,9 +37,13 @@
   .fluxo span{padding:6px 10px;border-radius:6px;background:var(--fundo);border:1px solid var(--borda);font-weight:600;font-size:13px}
   .oculto{display:none}
   @media print{.busca,nav.indice{display:none} header{background:#fff;color:#000;border-bottom:3px solid #000} th{background:#ddd;color:#000} body{font-size:12px}}
+.pdfbtn{position:fixed;right:16px;top:16px;background:#fff;color:#1e3a8a;border:2px solid #1e3a8a;border-radius:20px;padding:6px 14px;font-size:13px;font-weight:600;text-decoration:none;z-index:9}
+@page{size:A4;margin:12mm}
+@media print{.pdfbtn{display:none}}
 </style>
 </head>
 <body>
+<a class="pdfbtn" href="https://jstamiosso.github.io/prm03004/regras/guia_rapido_regras.pdf" target="_blank" rel="noopener" download title="Baixa a versão mais recente em PDF">⬇ Baixar PDF</a>
 <header>
   <h1>📗 Guia Rápido de Regras — Sistema Web PRM (SWP)</h1>
   <p>PRM 03/004 · para Secretários das JSM e equipe do PRM · versão de 20/12/2026 (rev. 7) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
