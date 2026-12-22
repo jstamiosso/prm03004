@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POP — Transferência de vinculação | SWP - Sistema Web PRM</title>
+<style>
+@page{size:A4;margin:14mm}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f2937;max-width:900px;margin:24px auto;padding:0 16px;line-height:1.5;font-size:15px}
+h1{font-size:24px;margin:0 0 4px;color:#1e3a8a}h2{font-size:19px;margin:28px 0 8px;color:#1e3a8a;border-bottom:2px solid #dbeafe;padding-bottom:4px}
+.sub{color:#6b7280;font-size:13px;margin-bottom:16px}
+.caixa{border-radius:10px;padding:12px 14px;margin:12px 0}.azul{background:#eff6ff;border:1px solid #bfdbfe}.amar{background:#fffbeb;border:1px solid #fde68a}.verm{background:#fef2f2;border:1px solid #fecaca}.verde{background:#f0fdf4;border:1px solid #bbf7d0}
+ol.passos{counter-reset:p;list-style:none;padding:0}ol.passos>li{counter-increment:p;position:relative;padding-left:42px;margin:14px 0;min-height:32px;break-inside:avoid;page-break-inside:avoid}
+ol.passos>li:before{content:counter(p);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:#2563eb;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+img{max-width:100%;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 1px 4px #0001;margin:8px 0}
+.fig{font-size:12px;color:#6b7280;text-align:center;margin-top:-4px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f3f4f6}
+.fluxo{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;font-weight:600}.fluxo span{background:#dbeafe;border-radius:8px;padding:6px 10px}.fluxo b{color:#9ca3af}
+.pdf{position:fixed;right:16px;bottom:16px;background:#2563eb;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px #0003}
+@media print{ol.passos>li{break-inside:avoid;page-break-inside:avoid}.pdf{display:none}body{margin:0;max-width:none}h2{break-after:avoid}img,.caixa,li{break-inside:avoid}}
+</style></head><body>
+<button class="pdf" onclick="window.print()">⬇ Baixar PDF</button>
+<h1>🔁 Transferência de vinculação</h1>
+<div class="sub">POP — Procedimento Operacional Padrão · SWP - Sistema Web PRM · PRM 03/004 · versão de 22/12/2026<br>Para: <b>Secretários de JSM</b> e <b>Auxiliares do PRM</b>. As imagens usam dados fictícios.</div>
+
+<div class="caixa azul"><b>O que é?</b> Quando um cidadão <b>muda de município</b> e passa a ser atendido por outra JSM, os lançamentos dele do <b>mês aberto</b> também mudam de JSM. Assim o valor financeiro e o alistamento aparecem no mapa da JSM certa.</div>
+
+<div class="fluxo"><span>1. Secretário da JSM de <u>destino</u> informa</span><b>→</b><span>2. Auxiliar do PRM analisa</span><b>→</b><span>3. Aprova (ou devolve)</span><b>→</b><span>4. Lançamentos mudam de JSM</span><b>→</b><span>5. Mapas refeitos e assinados</span></div>
+
+<h2>Exemplo usado neste POP</h2>
+<p>João Exemplo da Silva fez o alistamento <b>fora do prazo</b> em <b>Jaguari</b> (taxa de R$ 6,71). Depois mudou-se para <b>São Borja</b>. O mapa de dezembro de Jaguari já tinha sido gerado.</p>
+<img src="img_tv/tv1_lancamento.png" alt="Lançamento em Jaguari"><div class="fig">O lançamento original, feito pela JSM de Jaguari (Arrecadação).</div>
+
+<h2>👤 Parte 1 — Secretário da JSM de destino (quem recebe o cidadão)</h2>
+<div class="caixa amar">⚠️ Quem informa é sempre a JSM <b>para onde o cidadão foi</b> (no exemplo, São Borja). A JSM de origem não precisa fazer nada.</div>
+<ol class="passos">
+<li><b>Antes, no SERMIL:</b> confira o comprovante de residência e faça a transferência do cidadão no SERMIL.</li>
+<li>No SWP, clique no menu <b>Transferência de vinculação</b>.</li>
+<li>Preencha: <b>RA</b> (12 números), <b>Nome do cidadão</b>, <b>Data da transferência no SERMIL</b> e a <b>JSM de origem</b>.<br>
+Se o cidadão veio de <b>outro PRM</b>, escolha <b>"Fora do PRM 03/004"</b> e escreva na Observação de onde ele veio.</li>
+<li>Escreva uma <b>Observação</b> curta (ex.: "comprovante de residência apresentado").</li>
+<li>Marque a caixa da <b>declaração</b> (fé de ofício) e clique em <b>Enviar ao PRM</b>.</li>
+</ol>
+<img src="img_tv/tv2_formulario.png" alt="Formulário da transferência"><div class="fig">O formulário preenchido pela JSM de São Borja.</div>
+<div class="caixa verde">✅ Pronto! A transferência aparece na lista com a situação <b>Solicitada</b>. Você recebe um aviso no 🔔 quando o PRM aprovar ou devolver.</div>
+<div class="caixa verm">❌ <b>Erros comuns</b><br>• <b>"A data não pode ser futura"</b>: use a data em que a transferência foi feita no SERMIL (hoje ou antes).<br>• <b>"Já existe uma transferência em andamento para este RA"</b>: espere o PRM analisar a anterior.<br>• <b>"A JSM de origem é a mesma de destino"</b>: confira a JSM de origem.</div>
+
+<h2>🛡️ Parte 2 — Auxiliar do PRM (análise e aprovação)</h2>
+<ol class="passos">
+<li>Abra <b>Mapas e Controle › Auditoria</b>. No topo aparece o quadro <b>🔁 Transferências de vinculação</b>, com as que estão esperando.</li>
+</ol>
+<img src="img_tv/tv3_aviso_auditoria.png" alt="Quadro de transferências na Auditoria"><div class="fig">A transferência esperando análise, no topo da Auditoria.</div>
+<ol class="passos" start="2" style="counter-reset:p 1">
+<li><b>Confira no SERMIL</b> se a transferência foi feita.</li>
+<li>Clique em <b>Analisar</b>. A janela mostra tudo o que vai acontecer <b>antes</b> de você aprovar:
+<ul><li><b>Lançamentos que passam</b> para a JSM de destino (só os do <b>mês aberto</b>);</li>
+<li><b>Mapas do mês</b> que vão para a lixeira do Drive (precisam ser gerados de novo).</li></ul></li>
+<li>Escolha:
+<ul><li><b>Aprovar</b> (ou <b>Aprovar e excluir mapas</b>, quando houver mapa): os lançamentos passam para a nova JSM;</li>
+<li><b>Devolver ao secretário</b>: escreva o motivo (ex.: data errada). A JSM corrige e envia de novo;</li>
+<li><b>Fechar</b>: não faz nada; você pode analisar depois.</li></ul></li>
+</ol>
+<img src="img_tv/tv4_analise.png" alt="Janela de análise"><div class="fig">A análise mostra o lançamento que passa para São Borja e os 2 mapas de Jaguari que vão para a lixeira.</div>
+<div class="caixa verde">✅ Depois de aprovar: as duas JSM e o PRM recebem aviso no 🔔. <b>Gere de novo os mapas</b> das JSM envolvidas (Mapas e Controle › Geração de Mapas) e as JSM assinam pelo assinador do SWP ou no gov.br, como sempre.</div>
+
+<h2>📌 Regras importantes</h2>
+<table><tr><th>Situação</th><th>O que o SWP faz</th></tr>
+<tr><td>Lançamento do <b>mês aberto</b></td><td>Passa para a JSM de destino.</td></tr>
+<tr><td>Lançamento de <b>mês já fechado</b></td><td>Fica na JSM de origem (é histórico). A janela avisa quantos ficaram.</td></tr>
+<tr><td>Cidadão vindo de <b>fora do PRM</b></td><td>Não há lançamentos para mover: a aprovação só registra.</td></tr>
+<tr><td>Mapa do mês já gerado ou assinado</td><td>Vai para a lixeira do Drive e precisa ser gerado e assinado de novo.</td></tr>
+<tr><td>Registro</td><td>Tudo fica gravado no registro do sistema: quem informou, quem aprovou ou devolveu, data e hora.</td></tr></table>
+<p class="sub" style="margin-top:20px">Dúvidas: fale com o PRM 03/004. Consulte também o Manual do Secretário e o Guia Rápido de Regras.</p>
+</body></html>
