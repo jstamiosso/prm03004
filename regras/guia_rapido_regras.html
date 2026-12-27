@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guia Rápido de Regras — SWP PRM 03/004</title>
+<title>Guia Rápido de Regras — SWP - Sistema Web PRM</title>
 <style>
   :root{--verde:#2e7d32;--azul:#1565c0;--laranja:#e65100;--verm:#c62828;--cinza:#555;--borda:#d0d7de;--fundo:#f6f8fa}
   *{box-sizing:border-box}
@@ -46,7 +46,7 @@
 <a class="pdfbtn" href="https://jstamiosso.github.io/prm03004/regras/guia_rapido_regras.pdf" target="_blank" rel="noopener" download title="Baixa a versão mais recente em PDF">⬇ Baixar PDF</a>
 <header>
   <h1>📗 Guia Rápido de Regras — Sistema Web PRM (SWP)</h1>
-  <p>PRM 03/004 · para Secretários das JSM e equipe do PRM · versão de 22/12/2026 (rev. 10) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
+  <p>SWP - Sistema Web PRM · para Secretários das JSM e equipe do PRM · versão de 27/12/2026 (rev. 12) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
 </header>
 <main>
 <div class="busca"><input id="q" type="search" placeholder="🔎 Digite para procurar (ex.: analógico, extravio, EXAR, 46 anos, mapa)…"></div>
@@ -248,10 +248,10 @@
   <h3>🧭 Implantar o SWP em outro PRM <span class="tag">PRM</span></h3>
   <ul>
     <li>Página <b>/implantar/</b> no GitHub: lista do que ter em mãos (PRM, cidade, <b>Tipo do PRM</b>, Delegado Chefe, JSM e dados do PCA).</li>
-    <li><b>Tipo do PRM (I a IV)</b> conta os <b>Delegados do Sv Mil</b>, não as delegacias: um Delegado pode ter várias delegacias e JSM. O 03/004 é Tipo I.</li>
+    <li><b>Tipo do PRM (I a IV)</b> conta os <b>Delegados do Sv Mil</b>, não as delegacias: um Delegado pode ter várias delegacias e JSM.</li>
     <li>Na página /implantar/, faça uma cópia da <b>planilha de implantação</b> (abas JSM, Delegacias, Secretarios, Prefeitos e Efetivo) e preencha antes; o Assistente já importa a aba JSM.</li>
     <li>Ao terminar, o Assistente guarda a planilha em <b>Drive › site</b> como <b>swp_prm + número</b> (ex.: swp_prm03005), protege as abas e mostra o <b>📋 Checklist de implantação</b> (também em ⚙️ Ações). Para publicar: ⚙️ Ações › <b>🚀 Publicar o sistema</b>.</li>
-    <li>O PRM novo nasce do <b>modelo swp_prm0X-00X</b>, com o código igual ao do 03/004 e o Calendário DSM do ano. Ordem das atualizações: <b>cópia de teste → produção → modelo</b>.</li>
+    <li>O PRM novo nasce do <b>modelo swp_prm0X-00X</b>, com o código igual ao da produção e o Calendário DSM do ano. Ordem das atualizações: <b>cópia de teste → produção → modelo</b>.</li>
   </ul>
 </div>
 
@@ -334,8 +334,9 @@
   </ul>
 </div>
 
-<p class="nota">Fontes: Registro de Regras de Negócio do SWP (R01–R54), Manual do Secretário V2.20.4, casos confirmados pelo Chefe do PRM (05/11/2026) e avisos/novidades publicados no sistema. Valores em "×" = múltiplos da taxa militar vigente no trimestre.</p>
+<p class="nota">Fontes: Registro de Regras de Negócio do SWP (R01–R54), Manual do Secretário V2.21.0, casos confirmados pelo Chefe do PRM (05/11/2026) e avisos/novidades publicados no sistema. Valores em "×" = múltiplos da taxa militar vigente no trimestre.</p>
 </main>
+<p style="margin-top:22px;padding-top:8px;border-top:1px solid #d1d5db;font-size:12px;color:#6b7280;text-align:center">Sistema Web PRM (SWP) desenvolvido pelo Cap Tamiosso - Ch PRM 03/004</p>
 <script>
 const q=document.getElementById('q');
 q.addEventListener('input',()=>{const t=q.value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
