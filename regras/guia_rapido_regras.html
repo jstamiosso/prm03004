@@ -46,7 +46,7 @@
 <a class="pdfbtn" href="https://jstamiosso.github.io/prm03004/regras/guia_rapido_regras.pdf" target="_blank" rel="noopener" download title="Baixa a versão mais recente em PDF">⬇ Baixar PDF</a>
 <header>
   <h1>📗 Guia Rápido de Regras — Sistema Web PRM (SWP)</h1>
-  <p>SWP - Sistema Web PRM · para Secretários das JSM e equipe do PRM · versão de 27/12/2026 (rev. 12) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
+  <p>SWP - Sistema Web PRM · para Secretários das JSM e equipe do PRM · versão de 30/12/2026 (rev. 13) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
 </header>
 <main>
 <div class="busca"><input id="q" type="search" placeholder="🔎 Digite para procurar (ex.: analógico, extravio, EXAR, 46 anos, mapa)…"></div>
@@ -98,6 +98,7 @@
   <tr><td>Faltou à CS 1ª vez</td><td>Faltar à CS pela 1ª vez (Nº 2 Art 176)</td><td>CAM</td><td>PIX</td><td>1×</td></tr>
   <tr><td>Faltou à CS 2ª vez</td><td>Nº 1 Art 178</td><td>CAM</td><td>PIX</td><td>5×</td></tr>
   <tr><td>Faltou à CS 3ª vez em diante</td><td>Nº 2 Art 178</td><td>CAM</td><td>PIX</td><td>5× <b>cada</b> falta</td></tr>
+  <tr><td><b>Emissão de CR ou CSM digital sem cobrança</b> (atualização ou troca do analógico)</td><td><b>Isento de Pgto de Taxa</b>, cfe Art 53 LSM. Nunca "Isento de Multa".</td><td>CR / CSM</td><td><b>ISENTO</b></td><td class="zero">Qtd 0 · Unitário R$ 0,00</td></tr>
   <tr><td>EXAR entre 01/12 e 31/01</td><td>Só: Isento de Pgto de Taxa, cfe Art 53 LSM (novo CR/CSM)</td><td>CR / CSM</td><td>ISENTO</td><td>R$ 0,00</td></tr>
   <tr><td>EXAR fora do prazo — <b>Praça</b></td><td>Deixar de apresentar-se no EXAR (Praças) (Nº 3 Art 176) <b>+</b> Isento Art 53 (novo CR)</td><td>CR</td><td>PIX</td><td>1× por ano faltado</td></tr>
   <tr><td>EXAR fora do prazo — <b>Of R2</b></td><td>Deixar de apresentar-se no EXAR (Of R2) (Nº 3 Art 177) <b>+</b> Isento Art 53 (novo CSM)</td><td>CSM</td><td>PIX</td><td>3× por ano faltado</td></tr>
@@ -191,6 +192,7 @@
     <li><b>01/12 a 31/01</b>: sem multa. Lança só o <b>Isento de Pgto de Taxa, cfe Art 53 LSM</b>, Tipo CR/CSM, ISENTO.</li>
     <li><b>Fora desse período</b>: Praça 1× (Nº 3 Art 176) ou Of R2 3× (Nº 3 Art 177) <b>por ano faltado</b> (ajuste a Qtd), Tipo CR/CSM, Observações com a fé de ofício do pagamento — <b>mais</b> o Art 53 do novo certificado.</li>
     <li>O novo CR/CSM é <b>sempre</b> obrigatório após a apresentação (no prazo ou fora).</li>
+    <li>A <b>multa</b> e a <b>emissão</b> do certificado são <b>dois lançamentos</b>: a multa com a forma em que o cidadão pagou; a emissão com "Isento de Pgto de <b>Taxa</b>", ISENTO, Qtd 0, R$ 0,00.</li>
     <li>Cidadão de <b>outro município</b>: marque a caixa 🔀 (só CR/CSM). O campo <b>OM</b> é só informativo.</li>
   </ul>
   <p><span class="tag del">DELEGADO</span> Del Of Mob assina CR/CSM no MAD e defere.</p>
@@ -264,8 +266,8 @@
   <tr><td>O que conta no pró-labore?</td><td><b>CAM</b> (no prazo pelo 8129; fora do prazo pelo lançamento), <b>CDI</b> e <b>CDSA</b>.</td></tr>
   <tr><td>O que NÃO conta?</td><td>Tipo errado para o motivo; 2º certificado igual no mês (Art 53); <b>CI</b>.</td></tr>
   <tr><td>CAM + CDI no mesmo mês?</td><td>Vale o certificado: o CAM deixa de contar (aparece "CAM invalidado").</td></tr>
-  <tr><td>Certificado com valor zero conta?</td><td><b>Sim</b> — é para isso que se lança com forma ISENTO (ex.: troca do analógico).</td></tr>
-  <tr><td>CR/CSM conta para o Del Of Mob?</td><td>Só pelo lançamento <b>Isento de Pgto de Taxa, Art 53</b>, Tipo CR/CSM, ISENTO.</td></tr>
+  <tr><td>Certificado com valor zero conta?</td><td><b>Sim</b> — é para isso que se lança com forma ISENTO (ex.: troca do analógico). No <b>CDI/CDSA</b> isento use <b>quantidade 1</b> e unitário <b>R$ 0,00</b>: conta 1 certificado e não soma valor financeiro.</td></tr>
+  <tr><td>CR/CSM conta para o Del Of Mob?</td><td>Só pelo lançamento <b>Isento de Pgto de Taxa, Art 53</b>, Tipo CR/CSM, ISENTO. Emissão de certificado é <b>taxa</b>, não multa: com "Isento de <b>Multa</b>" o CR/CSM <b>não conta</b>. A quantidade fica 0.</td></tr>
   <tr><td>Valor histórico muda com a nova taxa?</td><td>Não. O lançamento guarda o valor da época.</td></tr>
 </table>
 
@@ -334,7 +336,7 @@
   </ul>
 </div>
 
-<p class="nota">Fontes: Registro de Regras de Negócio do SWP (R01–R54), Manual do Secretário V2.21.0, casos confirmados pelo Chefe do PRM (05/11/2026) e avisos/novidades publicados no sistema. Valores em "×" = múltiplos da taxa militar vigente no trimestre.</p>
+<p class="nota">Fontes: Registro de Regras de Negócio do SWP (R01–R63), Manual do Secretário V2.21.0, casos confirmados pelo Chefe do PRM (05/11/2026) e avisos/novidades publicados no sistema. Valores em "×" = múltiplos da taxa militar vigente no trimestre.</p>
 </main>
 <p style="margin-top:22px;padding-top:8px;border-top:1px solid #d1d5db;font-size:12px;color:#6b7280;text-align:center">Sistema Web PRM (SWP) desenvolvido pelo Cap Tamiosso - Ch PRM 03/004</p>
 <script>
