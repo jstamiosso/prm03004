@@ -46,7 +46,7 @@
 <a class="pdfbtn" href="https://jstamiosso.github.io/prm03004/regras/guia_rapido_regras.pdf" target="_blank" rel="noopener" download title="Baixa a versão mais recente em PDF">⬇ Baixar PDF</a>
 <header>
   <h1>📗 Guia Rápido de Regras — Sistema Web PRM (SWP)</h1>
-  <p>SWP - Sistema Web PRM · para Secretários das JSM e equipe do PRM · versão de 31/12/2026 (rev. 17) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
+  <p>SWP - Sistema Web PRM · para Secretários das JSM e equipe do PRM · versão de 31/12/2026 (rev. 18) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
 </header>
 <main>
 <div class="busca"><input id="q" type="search" placeholder="🔎 Digite para procurar (ex.: analógico, extravio, EXAR, 46 anos, mapa)…"></div>
@@ -152,7 +152,7 @@
 </div>
 
 <div class="card nao">
-  <h3>⛔ Requerer CDI de quem NÃO passou pela CS</h3>
+  <h3><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> Requerer CDI de quem NÃO passou pela CS</h3>
   <p>Não se cobra. Quem dispensa é o <b>Presidente da CS</b>. Exceções (o sistema só avisa): município não tributável, maior de 30, dispensado pela CS. <b>Em dúvida, consulte o PRM antes de cobrar.</b></p>
 </div>
 
@@ -277,17 +277,18 @@
 <h2 id="t5">5. O que o sistema bloqueia ou avisa</h2>
 <table>
   <tr><th>Situação</th><th>O que acontece</th><th>O que fazer</th></tr>
-  <tr><td>Mesma <b>taxa</b>, mesmo RA, mesmo mês</td><td>⛔ Bloqueia</td><td>Taxas diferentes podem (ex.: adiamento e depois Requerer CDI).</td></tr>
-  <tr><td><b>Multa</b> idêntica no mesmo dia</td><td>⛔ Bloqueia</td><td>Multas legítimas em dias diferentes podem (3ª e 4ª falta).</td></tr>
-  <tr><td>2º CDI/CDSA do RA no mês</td><td>⛔ Obriga converter para Art 53</td><td>Forma ISENTO. Se o cidadão já pagou: mantenha a forma e escreva "<b>Arrecadação cobrada incorretamente do cidadão.</b>" (sem devolução).</td></tr>
+  <tr><td>Mesma <b>taxa</b>, mesmo RA, mesmo mês</td><td><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> Bloqueia</td><td>Taxas diferentes podem (ex.: adiamento e depois Requerer CDI).</td></tr>
+  <tr><td><b>Multa</b> idêntica no mesmo dia</td><td><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> Bloqueia</td><td>Multas legítimas em dias diferentes podem (3ª e 4ª falta).</td></tr>
+  <tr><td>2º CDI/CDSA do RA no mês</td><td><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> Obriga converter para Art 53</td><td>Forma ISENTO. Se o cidadão já pagou: mantenha a forma e escreva "<b>Arrecadação cobrada incorretamente do cidadão.</b>" (sem devolução).</td></tr>
   <tr><td>Tipo não combina com o motivo</td><td>⚠️ Avisa</td><td>Clique em Corrigir. Se salvar assim, <b>não conta</b>.</td></tr>
-  <tr><td>Forma <b>ISENTO</b> com valor maior que zero</td><td>⛔ Não salva, não aprova e não defere</td><td>Não pagou: unitário R$ 0,00. Pagou: troque a forma para PIX, GRU ou CARTÃO.</td></tr>
+  <tr><td>Forma <b>ISENTO</b> com valor maior que zero</td><td><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> Não salva, não aprova e não defere</td><td>Não pagou: unitário R$ 0,00. Pagou: troque a forma para PIX, GRU ou CARTÃO.</td></tr>
   <tr><td>Lançamento <b>Pendente</b> ou com erro</td><td>O secretário não edita</td><td><b>Quem corrige é o PRM.</b> O secretário lê o motivo, confere e informa ao PRM o RA e o que está certo. Não lance de novo.</td></tr>
   <tr><td>RA já tem lançamentos</td><td>🟧 Caixa laranja (qualquer JSM)</td><td>Só informa; prossiga se for lançamento diferente.</td></tr>
   <tr><td>Nome preenchido pelo RA</td><td>Automático</td><td><b>Confira com o documento</b>.</td></tr>
   <tr><td>Idade/falta fora da regra; 46+</td><td>⚠️ Só avisa</td><td>A cobrança já foi feita no SERMIL; confira e "lance mesmo assim" se correto.</td></tr>
   <tr><td>Pagamento de <b>mês já fechado</b></td><td>⚠️ Avisa</td><td>Guarda a data real e entra no mapa do mês atual (coluna OBS). O mapa antigo não muda.</td></tr>
-  <tr><td>Editar lançamento de mês fechado</td><td>⛔ Bloqueia (exceto Admin)</td><td>Anotar o erro nas Observações. Pagamento esquecido: lançar normalmente, com a data do comprovante.</td></tr>
+  <tr><td>Processo especial com status <b>Invalidado</b></td><td>Não é analisado</td><td>O motivo aparece na linha. Se foi engano, fale com o PRM: ele pode reabrir. Antes de criar outro, confira se já existe um cadastrado.</td></tr>
+  <tr><td>Editar lançamento de mês fechado</td><td><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> Bloqueia (exceto Admin)</td><td>Anotar o erro nas Observações. Pagamento esquecido: lançar normalmente, com a data do comprovante.</td></tr>
 </table>
 
 <!-- ================= 6 ================= -->
@@ -307,7 +308,7 @@
 <div class="card">
   <ul>
     <li>Assine pelo botão <b>"Assinar no sistema"</b> (senha do SWP) ou baixe e assine no <b>gov.br sem imprimir</b>.</li>
-    <li>⛔ Recusados: mapa impresso e digitalizado, foto, "imprimir em PDF", planilha antiga, mapa de outra JSM/mês ou versão substituída.</li>
+    <li><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> Recusados: mapa impresso e digitalizado, foto, "imprimir em PDF", planilha antiga, mapa de outra JSM/mês ou versão substituída.</li>
     <li>Não apague o <b>código de origem</b> do rodapé.</li>
     <li>Obs 5 a/b = valores de CR/CSM em trânsito. Coluna OBS = pagamento de mês já fechado.</li>
   </ul>
@@ -317,6 +318,7 @@
 <h2 id="t8">8. Novidades recentes (resumo dos avisos)</h2>
 <table>
   <tr><th>Desde</th><th>Novidade</th></tr>
+  <tr><td>dez/2026 (2.27)</td><td>Processo especial não é mais excluído: o PRM <b>invalida</b>, com motivo, e pode reabrir. A JSM continua vendo o processo. PRM: curso com inscritos não é excluído, usa-se <b>Encerrar</b>; AuxPRM e Delegado também alteram a tabela de soldo e diária; <b>Manual do PRM</b> publicado.</td></tr>
   <tr><td>dez/2026 (2.26)</td><td>ISENTO não aceita valor; CDSA e OUTROS no Mapa de Situação de dezembro. PRM: Auditoria mostra todos os dados na linha, com "Corrigir agora" e "Devolver ao secretário"; tela <b>Taxas, multas e amparos</b> em Dados Cadastrais › Listas do Sistema (Admin, Delegado e AuxPRM): a lei mudou, inative o motivo e crie outro.</td></tr>
   <tr><td>dez/2026 (2.20.6)</td><td>Transferência de vinculação: a data de hoje é aceita a qualquer hora e a análise de cidadão vindo de fora do PRM funciona. Novo POP passo a passo em /manual/pop/.</td></tr>
   <tr><td>dez/2026 (2.20.5)</td><td>Manual e Guia em PDF para baixar (botão ⬇ Baixar PDF e página /manual/ no portal); ajuda de Usuários com o que cada perfil faz; verificador de assinatura com campo para digitar o código.</td></tr>
@@ -342,7 +344,7 @@
   </ul>
 </div>
 
-<p class="nota">Fontes: Registro de Regras de Negócio do SWP (R01–R67), Manual do Secretário V2.26.0, casos confirmados pelo Chefe do PRM (05/11/2026) e avisos/novidades publicados no sistema. Valores em "×" = múltiplos da taxa militar vigente no trimestre.</p>
+<p class="nota">Fontes: Registro de Regras de Negócio do SWP (R01–R73), Manual do Secretário V2.27.0, casos confirmados pelo Chefe do PRM (05/11/2026) e avisos/novidades publicados no sistema. Valores em "×" = múltiplos da taxa militar vigente no trimestre.</p>
 </main>
 <p style="margin-top:22px;padding-top:8px;border-top:1px solid #d1d5db;font-size:12px;color:#6b7280;text-align:center">Sistema Web PRM (SWP) desenvolvido pelo Cap Tamiosso - Ch PRM 03/004</p>
 <script>
