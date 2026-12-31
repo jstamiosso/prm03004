@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manual do PRM | SWP - Sistema Web PRM</title>
+<style>
+@page{size:A4;margin:14mm}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f2937;max-width:920px;margin:24px auto;padding:0 16px;line-height:1.5;font-size:15px}
+h1{font-size:27px;margin:0 0 4px;color:#1e3a8a}h2{font-size:21px;margin:34px 0 8px;color:#fff;background:#1e3a8a;border-radius:8px;padding:8px 14px}h3{font-size:17px;margin:24px 0 6px;color:#1e3a8a;border-bottom:2px solid #dbeafe;padding-bottom:3px}
+.sub{color:#6b7280;font-size:13px;margin-bottom:14px}
+.caixa{border-radius:10px;padding:10px 14px;margin:12px 0}.azul{background:#eff6ff;border:1px solid #bfdbfe}.amar{background:#fffbeb;border:1px solid #fde68a}.verm{background:#fef2f2;border:1px solid #fecaca}.verde{background:#f0fdf4;border:1px solid #bbf7d0}
+ol.p{counter-reset:p;list-style:none;padding:0}ol.p>li{counter-increment:p;position:relative;padding-left:40px;margin:10px 0;min-height:30px}
+ol.p>li:before{content:counter(p);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#2563eb;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+img{max-width:100%;border:1px solid #e5e7eb;border-radius:8px;margin:8px 0 2px;display:block}img.m{max-width:58%;margin-left:auto;margin-right:auto}img.s{max-width:36%;margin-left:auto;margin-right:auto}
+.fig{font-size:12px;color:#6b7280;text-align:center;margin-bottom:10px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0;break-inside:avoid}td,th{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f3f4f6}td.c,th.c{text-align:center}
+.fluxo{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;font-weight:600;margin:10px 0}.fluxo span{background:#dbeafe;border-radius:8px;padding:6px 10px}.fluxo b{color:#9ca3af}
+.tag{font-size:11px;font-weight:700;border-radius:5px;padding:2px 7px;background:#e0e7ff;color:#3730a3;white-space:nowrap}
+.sum a{color:#1e40af;text-decoration:none}.sum li{margin:3px 0}
+.pdf{position:fixed;right:16px;bottom:16px;background:#2563eb;color:#fff;border-radius:10px;padding:10px 16px;font-weight:700;text-decoration:none;box-shadow:0 2px 8px #0003}
+footer{margin-top:30px;border-top:1px solid #e5e7eb;padding-top:8px;font-size:12px;color:#6b7280;text-align:center}
+@media print{.pdf{display:none}body{margin:0;max-width:none}h2,h3{break-after:avoid}img,.caixa,ol.p>li,tr,.fluxo{break-inside:avoid}.fig{break-before:avoid}h2.nova{break-before:page}}
+</style></head><body>
+<a class="pdf" href="Manual_do_PRM_SWP.pdf" download target="_blank">⬇ Baixar PDF</a>
+<h1>📗 Manual do PRM</h1>
+<div class="sub">SWP - Sistema Web PRM · versão 2.27.0 de 31/12/2026<br>Para: <b>Auditor</b>, <b>AuxPRM</b>, <b>Delegado</b> e <b>Admin</b>. As imagens usam dados fictícios.</div>
+<div class="caixa azul"><b>Como usar este manual.</b> Vá direto à parte de que você precisa. Em qualquer tela do SWP, o botão <b>Ajuda "?"</b> traz o resumo dela. As regras de cada lançamento (motivo, tipo, forma e valor) estão no <b>Guia Rápido das Regras</b>.</div>
+<ul class="sum">
+<li><a href="#p1"><b>Parte 1. Primeiros dias</b></a>: perfis, menu, cadastros e liberação dos acessos</li>
+<li><a href="#p2"><b>Parte 2. Rotina diária</b></a>: auditar, corrigir, devolver e deferir</li>
+<li><a href="#p3"><b>Parte 3. Fechamento do mês</b></a>: 8129, 8135, conferência e mapas</li>
+<li><a href="#p4"><b>Parte 4. Administração do PRM</b></a>: Dashboard, relatórios, processos, amparos, avisos, obrigações, recursos, diárias, efetivo, usuários, cursos, arquivos, termo de posse e afastamentos</li>
+<li><a href="#p5"><b>Parte 5. Só para o Admin</b></a>: configurações, regras de negócio, modo da aba dados, ferramentas, backups e segurança</li>
+<li><a href="#p6"><b>Perguntas frequentes</b></a></li></ul>
+
+<h2 id="p1">Parte 1. Primeiros dias</h2>
+<h3>1.1 Quem faz o quê</h3>
+<table><tr><th>Tarefa</th><th class="c">Auditor</th><th class="c">AuxPRM</th><th class="c">Delegado</th><th class="c">Admin</th></tr>
+<tr><td>Assumir, auditar, pendenciar e indeferir</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td></tr>
+<tr><td><b>Deferir</b> (assinatura)</td><td class="c">–</td><td class="c">–</td><td class="c">✅</td><td class="c">✅</td></tr>
+<tr><td>Corrigir lançamento já deferido</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td></tr>
+<tr><td>Conferência do mês e geração de mapas</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td></tr>
+<tr><td>Termo de posse do prefeito</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td></tr>
+<tr><td>Editar cadastros, listas, amparos e afastamentos; tabela de soldo e diária; Recursos; Pró-Labore; Obrigações</td><td class="c">–</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td></tr>
+<tr><td>Dashboard, relatórios, processos especiais, transferências, avisos e diárias</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td></tr>
+<tr><td>Invalidar processo, cursos e Explorador de Nuvem (excluir e enviar)</td><td class="c">–</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td></tr>
+<tr><td>Efetivo, usuários e importação de cadastros</td><td class="c">–</td><td class="c">–</td><td class="c">✅</td><td class="c">✅</td></tr>
+<tr><td>Configurações, ferramentas e mapa sem código</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td class="c">✅</td></tr></table>
+<div class="caixa amar"><b>Quem defere cada tipo.</b> CDI, CDSA, CI e CAM: <b>Delegado do Sv Mil</b> da delegacia da JSM. CR e CSM: <b>Delegado Mobilizador</b>. O sistema recusa quem estiver fora do seu escopo. No PRM <b>Tipo IV</b>, o Chefe do PRM (Oficial Superior) consulta tudo e assina documentos, mas não defere nem edita lançamentos.</div>
+
+<h3>1.2 O menu</h3>
+<img class="s" src="img_prm/01_menu.png" alt="Menu do PRM" style="max-width:20%"><div class="fig">Clique no nome da categoria para abrir. Só uma fica aberta por vez.</div>
+<table><tr><th>Categoria</th><th>Telas</th></tr>
+<tr><td><b>Atendimento</b></td><td>Arrecadação · Transferência de vinculação · Processos Especiais · Dados Cadastrais</td></tr>
+<tr><td><b>Mapas e Controle</b></td><td>Geração de Mapas · Auditoria · Histórico de lançamentos · Relatórios</td></tr>
+<tr><td><b>Administração do PRM</b></td><td>Recursos · Calendário de Obrigações · Pró-Labore · Diárias e Gratificações · Efetivo · Importar cadastros · Cursos</td></tr>
+<tr><td><b>Sistema</b></td><td>Usuários · Explorador de Nuvem · Ferramentas · Configurações</td></tr>
+<tr><td><b>Utilidades</b></td><td>Calculadoras e verificador de assinatura</td></tr></table>
+<p>Cada pessoa vê só as telas do seu perfil.</p>
+
+<h3>1.3 Ordem para começar</h3>
+<ol class="p"><li><b>Efetivo do PRM:</b> cadastre os militares, com a função e a rubrica. Sem um chefe ativo, os documentos saem sem assinante.</li>
+<li><b>JSM, delegacias, secretários e prefeitos:</b> cadastre de uma vez em <b>Importar cadastros</b>. O passo a passo está no POP "Importação de cadastros".</li>
+<li><b>Delegacias:</b> confira se cada JSM está ligada a uma delegacia e se cada delegacia tem Delegado.</li>
+<li><b>Declaração de Desobrigado:</b> em Efetivo do PRM, gere o PDF, assine no gov.br e envie o arquivo assinado.</li>
+<li><b>Acessos:</b> avise os secretários e só então libere os logins.</li></ol>
+<img src="img_prm/51_efetivo.png" alt="Efetivo do PRM"><div class="fig">Efetivo do PRM. Ninguém é excluído: para desligar, edite e marque INATIVO.</div>
+<img src="img_prm/52_delegacias.png" alt="Delegacias"><div class="fig">Dados Cadastrais › Delegacias. Nas férias do Delegado, informe o substituto e a data final.</div>
+
+<h3>1.4 Liberar os acessos <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span></h3>
+<ol class="p"><li>Abra <b>Sistema › Gerenciar Usuários</b>, aba <b>Aguardando liberação</b>.</li>
+<li>Filtre por delegacia ou perfil e marque quem vai receber.</li>
+<li>Clique em <b>Liberar selecionados</b>, confira a quantidade e o texto e clique em <b>Enviar</b>. Não feche a página.</li>
+<li>Na aba <b>Ativos</b>, veja quem já entrou. Quem não recebeu: <b>Reenviar</b> (a senha anterior deixa de valer).</li></ol>
+<img src="img_prm/50_usuarios.png" alt="Usuários"><div class="fig">Só quem for marcado recebe o e-mail com o login e a senha.</div>
+<div class="caixa amar">⚠️ <b>Avise antes de liberar.</b> Quem recebe um e-mail de um sistema que não conhece pode achar que é golpe. A conta gratuita do Google envia cerca de 100 e-mails por dia; o que passar fica na fila e sai nos dias seguintes.</div>
+
+<h2 id="p2" class="nova">Parte 2. Rotina diária</h2>
+<div class="fluxo"><span>Recebido</span><b>→</b><span>Em Análise</span><b>→</b><span>Auditado</span><b>→</b><span>Deferido</span></div>
+<p>O secretário lança, o auditor confere e aprova, o Delegado assina. Se algo estiver errado, o lançamento vai para <b>Pendente</b> ou <b>Indeferido</b>, com o motivo. <b>Nada é apagado.</b></p>
+
+<h3>2.1 Auditar um lançamento <span class="tag">AUDITOR</span> <span class="tag">AUXPRM</span></h3>
+<ol class="p"><li>Abra <b>Mapas e Controle › Auditoria</b>. Os <b>Recebidos</b> ficam no topo, os mais antigos primeiro.</li>
+<li>Leia os dados na linha: tipo, amparo, <b>forma</b>, data do pagamento, quantidade × unitário e total.</li>
+<li>Clique em <b>Assumir</b>. O lançamento passa a <b>Em Análise</b>, com as suas iniciais.</li></ol>
+<img src="img_prm/10_fila.png" alt="Fila da Auditoria"><div class="fig">A fila mostra todos os dados antes mesmo de assumir.</div>
+<ol class="p" style="counter-reset:p 3"><li>Confira no <b>SERMIL</b>: o cidadão, o evento, o pagamento compensado, o tipo de certificado e o motivo.</li>
+<li>Escolha a ação:</li></ol>
+<table><tr><th>Botão</th><th>Quando usar</th><th>O que acontece</th></tr>
+<tr><td><b>Aprovar</b></td><td>Está tudo certo</td><td>Fica <b>Auditado</b> e vai para o Delegado</td></tr>
+<tr><td><b>Editar</b></td><td>Há erro e você sabe o dado certo</td><td>Você corrige e continua a auditoria</td></tr>
+<tr><td><b>Pendenciar</b></td><td>Falta uma informação da JSM</td><td>O secretário lê o motivo e informa ao PRM</td></tr>
+<tr><td><b>Indeferir</b></td><td>O lançamento não vale</td><td>Não conta. A JSM lança de novo, se for o caso</td></tr>
+<tr><td><b>Retornar</b></td><td>Assumiu por engano</td><td>Volta à situação anterior</td></tr></table>
+<img src="img_prm/12_em_analise.png" alt="Lançamento em análise"><div class="fig">Lançamento em análise, com os botões de ação.</div>
+
+<h3>2.2 Aviso vermelho: isenção errada</h3>
+<p>O aviso aparece em dois casos: o motivo é <b>Isento</b>, mas a forma é PIX, GRU ou CARTÃO; ou a forma é <b>ISENTO</b>, mas há valor. <b>Aprovar</b> fica apagado até resolver.</p>
+<img src="img_prm/13_aviso_isento.png" alt="Aviso de isenção errada"><div class="fig">O motivo diz Isento, mas a forma diz PIX. Descubra se o cidadão pagou.</div>
+<table><tr><th>Você sabe se ele pagou?</th><th>O que fazer</th></tr>
+<tr><td><b>Sei: não pagou</b></td><td><b>Corrigir agora › Não pagou.</b> A forma vira ISENTO e o valor, R$ 0,00.</td></tr>
+<tr><td><b>Sei: pagou</b> e o motivo é Isento</td><td><b>Corrigir agora › Sim, pagou.</b> O valor continua e a observação recebe "Arrecadação cobrada incorretamente do cidadão."</td></tr>
+<tr><td><b>Sei: pagou</b> e a forma está ISENTO</td><td><b>Corrigir agora › Sim, pagou.</b> Abre a edição: troque a forma para PIX, GRU ou CARTÃO.</td></tr>
+<tr><td><b>Não sei</b></td><td><b>Devolver ao secretário.</b> O motivo já vem escrito; ajuste se quiser.</td></tr></table>
+<img class="s" src="img_prm/14_devolver.png" alt="Devolver ao secretário" style="max-width:27%"><div class="fig">O texto do motivo aparece para a JSM.</div>
+
+<h3>2.3 Quem corrige é o PRM</h3>
+<div class="caixa verde"><b>O secretário não edita o lançamento depois de salvo.</b> No Pendente, ele lê o motivo, confere e <b>informa a correção ao PRM</b>. O auditor corrige pelo botão <b>Editar</b> e segue a auditoria.</div>
+<img class="m" src="img_prm/15_editar.png" alt="Editar registro" style="max-width:50%"><div class="fig">Ao escolher ISENTO, o unitário vai para R$ 0,00. O sistema não salva ISENTO com valor.</div>
+
+<h3>2.4 Deferir <span class="tag">DELEGADO</span></h3>
+<ol class="p"><li>Abra a <b>Auditoria</b>. A fila mostra os <b>Auditados</b> das suas JSM.</li>
+<li>Confira os dados da linha e assine o certificado no <b>MAD</b>.</li>
+<li>Clique em <b>Deferir</b>. Para vários, marque as caixas e use <b>Deferir Lote</b>.</li></ol>
+<img src="img_prm/20_delegado.png" alt="Fila do Delegado"><div class="fig">O Delegado vê os mesmos dados do auditor.</div>
+<p><b>Deferiu por engano?</b> Use o <b>Histórico de Assinaturas (Estorno)</b>, no fim da tela. Depois do estorno, o novo deferimento recebe a data do dia. Se a assinatura estava certa e o erro é só de dado, <b>não estorne</b>: use a correção do item 2.5.</p>
+<p><b>Bastidores</b> <span class="tag">AUXPRM</span> <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span> mostra o que está parado, com quem e há quantos dias.</p>
+<img class="m" src="img_prm/21_bastidores.png" alt="Bastidores" style="max-width:74%"><div class="fig">Bastidores: a visão geral da auditoria no mês.</div>
+
+<h3>2.5 Corrigir um lançamento já deferido</h3>
+<ol class="p"><li>Na Auditoria, marque <b>Editar Registro Deferido</b>, digite o RA e clique em <b>Buscar registro</b>.</li>
+<li>Escolha <b>Corrigir lançamento</b> (motivo, forma, quantidade ou valor) ou <b>Corrigir JSM</b>.</li>
+<li>Escreva a justificativa e salve. A assinatura e a data dela não mudam.</li>
+<li>O Delegado recebe o pedido e clica em <b>Ciente</b>.</li></ol>
+<img class="m" src="img_prm/32_corrigir.png" alt="Registros do RA" style="max-width:76%"><div class="fig">Escolha o lançamento que será corrigido.</div>
+<img class="m" src="img_prm/33_corrigir_form.png" alt="Corrigir lançamento deferido"><div class="fig">O quadro lilás mostra o que vai mudar.</div>
+<table><tr><th>Situação do mapa</th><th>O que o sistema faz</th></tr>
+<tr><td>Ainda não gerado</td><td>Corrige</td></tr>
+<tr><td>Gerado, sem assinatura</td><td>Pergunta se pode excluir o mapa. Depois, gere outro e avise a JSM</td></tr>
+<tr><td><b>Assinado ou mês fechado</b></td><td><b>Não corrige.</b> Veja o item 3.6</td></tr></table>
+
+<h3>2.6 Quem fez o quê</h3>
+<p>Em <b>Histórico de lançamentos</b>, busque pelo RA, nome ou JSM. Cada passo aparece com a data, a hora e o responsável. A busca começa com os últimos 90 dias; para casos antigos, mude a data inicial.</p>
+<img src="img_prm/30_historico.png" alt="Histórico de lançamentos"><div class="fig">Busca pelo RA.</div>
+<img class="m" src="img_prm/31_linha_tempo.png" alt="Linha do tempo"><div class="fig">A linha do tempo do lançamento.</div>
+
+<h2 id="p3" class="nova">Parte 3. Fechamento do mês</h2>
+<div class="fluxo"><span>1. Receber os 8129</span><b>→</b><span>2. Carregar o mês</span><b>→</b><span>3. Lançar o 8135</span><b>→</b><span>4. Conferir</span><b>→</b><span>5. Salvar</span><b>→</b><span>6. Gerar os mapas</span><b>→</b><span>7. Acompanhar</span></div>
+<div class="caixa amar"><b>Antes de fechar:</b> termine a auditoria do mês e resolva os avisos vermelhos. O certificado conta no mês em que foi <b>deferido</b>; o valor, no mês do <b>pagamento</b>.</div>
+<table><tr><th>Prazo</th><th>Quem</th><th>O quê</th></tr>
+<tr><td>Até o 2º dia útil</td><td>JSM</td><td>Enviar o Rel 8129, mesmo zerado</td></tr>
+<tr><td>Depois do 8129</td><td>PRM</td><td>Conferir e gerar os mapas</td></tr>
+<tr><td>Até o dia 10</td><td>JSM</td><td>Conferir, assinar e enviar os mapas</td></tr></table>
+
+<h3>3.1 Carregar o mês</h3>
+<ol class="p"><li>Abra <b>Mapas e Controle › Geração de Mapas</b>.</li><li>Escolha o mês e o ano e clique em <b>Carregar</b>.</li></ol>
+<img src="img_prm/40_mapas_topo.png" alt="Geração de Mapas"><div class="fig">O Delegado começa pelas suas JSM. "Ver todas as JSM" mostra o PRM inteiro.</div>
+<p>As ferramentas são os ícones coloridos. Passe o mouse para ver o nome. Da esquerda para a direita:</p>
+<img class="s" src="img_prm/41_ferramentas.png" alt="Ferramentas de auditoria" style="max-width:52%">
+<table><tr><th>Ícone</th><th>Ferramenta</th><th>Para que serve</th></tr>
+<tr><td>1</td><td>Administrar Rel 8129</td><td>Ver os 8129 recebidos. AuxPRM, Delegado e Admin corrigem ou excluem</td></tr>
+<tr><td>2</td><td><b>Lançar Rel 8135</b></td><td>Importar os totais do SERMIL</td></tr>
+<tr><td>3</td><td>Composição do CAM</td><td>Explicar a diferença do CAM</td></tr>
+<tr><td>4</td><td><b>Movimento do Mês</b></td><td>Listar os lançamentos, com filtros</td></tr>
+<tr><td>5</td><td>Simular regra de contagem</td><td>Comparar regras, sem gravar</td></tr>
+<tr><td>6</td><td>Alistados por classe</td><td>Consultar os alistados</td></tr>
+<tr><td>7</td><td><b>Gerar mapas - JSM individual</b></td><td>Gerar os mapas de uma JSM</td></tr>
+<tr><td>8</td><td>Relatório PDF da Auditoria</td><td>Imprimir a conferência do mês</td></tr>
+<tr><td>9</td><td>Analisar PDF SSM8129</td><td>Ler um 8129 em PDF</td></tr></table>
+
+<h3>3.2 Lançar o Rel 8135</h3>
+<ol class="p"><li>No SERMIL, baixe o <b>8135</b> do mês em <b>Excel</b>.</li>
+<li>No SWP, clique em <b>Lançar Rel 8135 › Importar XLSX do 8135</b>.</li>
+<li>Confira os totais e clique em <b>Salvar e conferir</b>.</li></ol>
+<img class="m" src="img_prm/46_rel8135.png" alt="Rel 8135" style="max-width:72%"><div class="fig">Os números entram sozinhos pela importação. Também podem ser digitados.</div>
+
+<h3>3.3 Conferir e salvar</h3>
+<img src="img_prm/42_conferencia.png" alt="Tabela de conferência"><div class="fig">Cada coluna compara o SWP com o 8135. Clique na JSM para ver os lançamentos dela.</div>
+<div class="caixa azul"><b>Como o SWP chega ao CAM Sistema:</b>
+<div class="fluxo"><span>PDF 8129 (no prazo)</span><b>+</b><span>Dados (176/1): apresentação fora do prazo</span><b>=</b><span>CAM Sistema</span></div>
+<b>PDF 8129</b> é o total de alistados no prazo que a JSM enviou. <b>Dados (176/1)</b> são os alistados fora do prazo lançados na Arrecadação: motivo "Apresentar-se fora do prazo para alistamento", Tipo CAM, pelo mês do pagamento, contando cada RA uma vez.<br>
+<b>Exemplo:</b> 12 no 8129 + 3 fora do prazo = <b>15</b>. É esse número que deve bater com o CAM do 8135.</div>
+<ol class="p"><li>Procure as JSM com diferença.</li>
+<li>Clique no nome da JSM. O <b>Movimento do Mês</b> mostra os lançamentos.</li>
+<li>Corrija o que for erro. O que tiver explicação, escreva em <b>Observações</b>.</li>
+<li>Clique em <b>Salvar conferência</b>. <b>Sem salvar, o sistema não libera os mapas.</b></li></ol>
+<img src="img_prm/44_movimento.png" alt="Movimento do mês"><div class="fig">Movimento do Mês. O filtro "Pago × Assinado" acha o que foi pago num mês e assinado em outro.</div>
+<table><tr><th>Diferença comum</th><th>O que verificar</th></tr>
+<tr><td>CDI ou CDSA a menos no SWP</td><td>Lançamento ainda não deferido, ou assinado em outro mês</td></tr>
+<tr><td>CAM a mais no SWP</td><td>Mesmo RA com CAM e CDI no mês: vale só o <b>CDI</b>. Com CDSA é igual: vale só o CDSA</td></tr>
+<tr><td>CAM diferente</td><td>8129 com total errado, ou Tipo diferente de CAM no alistamento fora do prazo</td></tr>
+<tr><td>O 8135 mudou depois</td><td>Cidadão transferido no SERMIL. A conferência salva é a fotografia do dia: não refaça</td></tr></table>
+
+<h3>3.4 Gerar os mapas</h3>
+<ol class="p"><li>Clique em <b>Gerar mapas - JSM individual</b>.</li><li>Marque a confirmação do mês, digite o <b>número da JSM</b> e clique em <b>Gerar mapas</b>.</li><li>Espere o aviso de conclusão. Roda uma geração por vez.</li></ol>
+<img class="s" src="img_prm/43_gerar.png" alt="Gerar mapas" style="max-width:27%"><div class="fig">Confira o mês antes de gerar.</div>
+<div class="caixa verm"><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> <b>Não gerou?</b> O motivo mais comum é a JSM não ter enviado o <b>Rel 8129</b> do mês. Peça o envio, mesmo zerado. Se aparecer "Salve no Passo 1 primeiro", volte ao item 3.3 e clique em <b>Salvar conferência</b>.</div>
+
+<h3>3.5 Acompanhar as assinaturas</h3>
+<p>No <b>Painel de Acompanhamento Geral</b>, clique em <b>Escanear Drive Agora</b> e veja o que falta em cada JSM.</p>
+<img src="img_prm/45_painel.png" alt="Painel de acompanhamento"><div class="fig">Documentos recebidos por JSM.</div>
+<div class="caixa azul"><b>Mapa recusado no envio?</b> O SWP só aceita o PDF da <b>última geração</b>, da JSM, do mês e do tipo certos. Se o mapa foi gerado de novo, a JSM precisa baixar o novo. Mapa impresso, digitalizado ou "imprimir em PDF" é recusado.</div>
+
+<h3>3.6 Mapa assinado não muda</h3>
+<div class="caixa verde"><b>O mapa assinado é a fotografia do mês.</b></div>
+<table><tr><th>Situação</th><th>O que fazer</th></tr>
+<tr><td>Descobriu um erro em mês fechado</td><td>Anote o erro nas <b>Observações</b> do lançamento. O valor não muda</td></tr>
+<tr><td>A JSM esqueceu um pagamento</td><td>Ela lança normalmente, com a <b>data do comprovante</b>. Entra no mapa do mês atual, com a referência na coluna OBS</td></tr>
+<tr><td>O mapa do mês ainda aberto precisa ser refeito</td><td>AuxPRM, Delegado ou Admin exclui o assinado no <b>Explorador de Nuvem</b>; corrija, gere outro e a JSM assina de novo</td></tr>
+<tr><td>Caso grave</td><td>Leve ao <b>Admin</b>, que decide</td></tr></table>
+
+<h3>3.7 Ler o Mapa de Situação</h3>
+<p>Desde o mapa de <b>dezembro/2026</b>, a taxa do <b>CDSA</b> conta na coluna do §3º Art 43 RLPSA. Os motivos sem coluna própria, como o Certificado de Isenção e as multas da LMFDV, somam em <b>OUTROS</b>. Os mapas anteriores não mudam.</p>
+
+<h2 id="p4" class="nova">Parte 4. Administração do PRM</h2>
+<h3>4.1 Dashboard <span class="tag">TODOS DO PRM</span></h3>
+<p>É o resumo do PRM. Escolha o tipo, o ano e o mês e clique em <b>Filtrar</b>.</p>
+<img src="img_prm/60_dashboard.png" alt="Dashboard"><div class="fig">Os quatro números do topo seguem o filtro.</div>
+<table><tr><th>Número</th><th>O que significa</th></tr>
+<tr><td><b>Total arrecadado</b></td><td>Soma dos valores pela <b>data do pagamento</b></td></tr>
+<tr><td><b>Total de processos</b></td><td>Lançamentos com o Tipo preenchido, pela data do pagamento</td></tr>
+<tr><td><b>Processos auditados</b></td><td>Os que já têm um auditor responsável, mesmo que ainda estejam em análise</td></tr>
+<tr><td><b>Certificados assinados</b></td><td>Contados pela <b>data da assinatura</b></td></tr></table>
+<div class="caixa amar"><b>O Dashboard é estatística.</b> Como usa duas datas, os números podem não bater entre si nem com o SERMIL. Para fechar o mês, use a conferência da Parte 3.</div>
+
+<h3>4.2 Relatórios <span class="tag">TODOS DO PRM</span></h3>
+<p>O <b>Relatório de Multas</b> lista os alistados fora do prazo e os refratários, pela data do pagamento. Escolha o mês, o ano e a JSM, clique em <b>Filtrar</b> e exporte em <b>CSV</b> (para abrir no Excel) ou <b>PDF</b>.</p>
+<img src="img_prm/61_relatorio.png" alt="Relatório de Multas"><div class="fig">O total muda conforme o filtro.</div>
+
+<h3>4.3 Processos Especiais <span class="tag">TODOS DO PRM</span></h3>
+<p>Aqui ficam os processos que dependem de análise e publicação, como Notoriamente Incapaz, Arrimo, adiamento de MFDV e retificação de dados.</p>
+<ol class="p"><li>A JSM cadastra o processo, com o número do SERMIL.</li><li>Você clica em <b>Auditar</b> e escolhe o <b>Status Auditoria</b>. O status do processo muda sozinho.</li><li>Se faltar algo, use <b>Pendente</b> e escreva o que falta em Comunicação e Observações.</li><li>Quando publicar, preencha a Nota BI, o Aditamento e o BI. O despacho padrão é completado com esses dados.</li><li>Clique em <b>Copiar p/ SERMIL</b> para levar o texto e em <b>Salvar Auditoria</b>.</li></ol>
+<img src="img_prm/62_processos.png" alt="Processos Especiais"><div class="fig">A lista de processos, com a situação de cada um.</div>
+<img class="m" src="img_prm/63_processo_aud.png" alt="Auditoria de processo" style="max-width:62%"><div class="fig">O texto do despacho vem pronto, conforme o tipo de processo.</div>
+<p><b>Cadastro repetido, feito por engano ou desistência?</b> AuxPRM, Delegado e Admin usam <b>Invalidar</b>, com motivo e explicação.</p>
+<img class="m" src="img_prm/62b_invalidar.png" alt="Invalidar processo" style="max-width:42%"><div class="fig">O motivo aparece para a JSM.</div>
+<div class="caixa verde"><b>Nenhum processo é apagado.</b> O invalidado sai da lista e aparece no filtro <b>Invalidado</b>, com quem invalidou, quando e por quê. Ali ele pode ser <b>reaberto</b> e volta ao ponto em que estava.</div>
+<p>Processo deferido ou indeferido já teve decisão e não pode ser invalidado. Processo negado é <b>Indeferido</b>, não Invalidado.</p>
+
+<h3>4.4 Transferência de vinculação <span class="tag">TODOS DO PRM</span></h3>
+<p>Quando o cidadão muda de município, a JSM de <b>destino</b> informa. O pedido aparece no topo da Auditoria.</p>
+<ol class="p"><li>Confira no SERMIL se a transferência foi feita.</li><li>Clique em <b>Analisar</b>. A janela mostra o que vai mudar antes de você decidir.</li><li><b>Aprove</b> ou <b>devolva</b>, com o motivo.</li><li>Se havia mapa do mês, ele vai para a lixeira. Gere de novo e avise as duas JSM.</li></ol>
+<p>Só mudam os lançamentos do <b>mês aberto</b>. Mês fechado fica na JSM de origem. O passo a passo com imagens está no <b>POP Transferência de vinculação</b>, no portal.</p>
+
+<h3>4.5 Taxas, multas e amparos <span class="tag">AUXPRM</span> <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span></h3>
+<p>Em <b>Dados Cadastrais › Listas do Sistema</b>. É daqui que saem o motivo, o amparo e o fator de cada lançamento.</p>
+<img src="img_prm/53_amparos.png" alt="Taxas, multas e amparos"><div class="fig">A coluna Mapa diz se o artigo tem coluna própria no Mapa de Situação. 🔒 = o sistema depende do motivo.</div>
+<table><tr><th>Você quer</th><th>Faça</th></tr>
+<tr><td>Criar um motivo</td><td><b>+ Novo</b>. Escolha TAXA ou MULTA e informe o fator (quantas vezes a taxa militar)</td></tr>
+<tr><td>A lei mudou o amparo ou o tipo</td><td><b>Inative</b> o motivo antigo e crie outro. Os lançamentos e mapas antigos ficam como estão</td></tr>
+<tr><td>Mudou só o fator</td><td>Edite o fator. Vale para os próximos lançamentos</td></tr>
+<tr><td>Tirar um motivo da lista</td><td><b>Inative</b>. Nada é excluído, e ele pode ser reativado</td></tr></table>
+<img class="m" src="img_prm/54_amparo_editar.png" alt="Editar motivo" style="max-width:46%"><div class="fig">Motivo já usado: descrição, amparo e tipo ficam travados.</div>
+<p><b>Outras listas da mesma tela.</b> São as opções que aparecem nos formulários do SWP:</p>
+<img src="img_prm/77_listas.png" alt="Listas do Sistema" style="max-width:78%;margin-left:auto;margin-right:auto"><div class="fig">Lápis = editar. Círculo cortado = inativar. Seta = reativar.</div>
+<table><tr><th>Lista</th><th>Onde aparece</th><th>Quando mexer</th></tr>
+<tr><td><b>OM</b></td><td>Campo OM da Arrecadação (informativo)</td><td>Cadastre as OM da sua área no começo do uso</td></tr>
+<tr><td><b>Tipo de Certificado</b></td><td>Campo Tipo da Arrecadação</td><td rowspan="2"><b>Não renomeie nem inative</b> os que já vêm no sistema. Mapas e contagens procuram CAM, CDI, CDSA, CI, CR, CSM, GRU, PIX, CARTÃO e ISENTO por esse nome exato</td></tr>
+<tr><td><b>Forma de Pagamento</b></td><td>Campo Forma da Arrecadação</td></tr>
+<tr><td><b>Tipo de Afastamento</b></td><td>Afastamentos (4.16)</td><td>Quando surgir um tipo novo, como uma licença municipal</td></tr>
+<tr><td><b>Posto/Graduação</b></td><td>Efetivo e Diárias</td><td>Raramente. O número de antiguidade (1 = mais antigo) define a ordem na lista</td></tr></table>
+<p>Item que não se usa mais é <b>inativado</b>: sai dos formulários, e os registros antigos continuam como estão.</p>
+
+<h3>4.6 Avisos aos secretários <span class="tag">TODOS DO PRM</span></h3>
+<ol class="p"><li>Abra <b>Avisos</b>, escreva o texto e confira a pré-visualização.</li><li>Escolha o tipo, a validade e o público: todas as JSM, uma delegacia, algumas JSM ou só o PRM.</li><li>Marque <b>Obrigatório</b> se a pessoa precisar clicar em "Li e entendi". Sem confirmação em 2 dias, o sistema manda lembrete por e-mail.</li><li>Clique em <b>Publicar aviso</b>. Em <b>Leituras</b>, veja quem confirmou.</li></ol>
+
+<img src="img_prm/70_avisos.png" alt="Avisos"><div class="fig">A pré-visualização mostra o aviso como o secretário vai ver.</div>
+<p><b>Modelos</b> guarda textos que você usa sempre. <b>Novidades</b> cria os cartões que aparecem no primeiro acesso depois de uma atualização; o cartão novo nasce como rascunho e só aparece depois de publicado.</p>
+<h3>4.7 Calendário de Obrigações <span class="tag">AUXPRM</span> <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span></h3>
+<p>Traz os prazos da DSM. O que estiver marcado em <b>Avisar</b> aparece no sininho até alguém marcar <b>Cumprida</b>.</p>
+<img src="img_prm/55_obrigacoes.png" alt="Calendário de Obrigações"><div class="fig">O ✔ verde marca a obrigação como cumprida.</div>
+
+<ol class="p"><li><b>Nova obrigação:</b> informe a data, o texto e o encargo.</li><li>Em <b>Avisar com antecedência</b>, escreva os dias separados por vírgula. O maior número define quando o aviso começa.</li><li>Marque <b>Avisar também os secretários</b> se a JSM precisar agir.</li><li>Cumpriu? Clique no ✔. Marcou errado? Desfaça no mesmo lugar.</li></ol>
+<p>No começo do ano, use a <b>importação</b> para trazer o calendário inteiro de uma planilha. Obrigação que não vale mais é inativada, com o motivo.</p>
+<img class="m" src="img_prm/71_obrigacao.png" alt="Nova obrigação" style="max-width:46%"><div class="fig">Cadastro de uma obrigação.</div>
+<h3>4.8 Recursos e Prestação de Contas (PCA) <span class="tag">AUXPRM</span> <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span></h3>
+<ol class="p"><li><b>Receber NC:</b> lance o crédito recebido.</li><li><b>Lançar:</b> informe onde foi aplicado (NE, OB, DARF, recolhimento ou transposição). O sistema não deixa passar do saldo.</li><li><b>Gerar PCA:</b> escolha o ano, revise o documento e só então assine.</li></ol>
+<div class="caixa amar">No recolhimento e na transposição, a <b>Descrição</b> vira a justificativa do PCA, exatamente como foi escrita. Antes do primeiro PCA, o Admin preenche a UG e os dados do Cmt em Configurações.</div>
+
+<h3>4.9 Pró-Labore <span class="tag">AUXPRM</span> <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span></h3>
+<p>Escolha os meses e clique em <b>Atualizar Dados</b>. Contam CAM, CDI e CDSA. O <b>CI não conta</b>. Confira a taxa militar no campo do topo antes de exportar.</p>
+
+<h3>4.10 Diárias e Gratificações <span class="tag">TODOS DO PRM</span></h3>
+<ol class="p"><li><b>① Lançar:</b> escolha o militar, a saída e o retorno, com hora. Marque <b>Gratificação</b> ou <b>Diária</b>; não dá para marcar as duas. Com Diária, a etapa de alimentação fica bloqueada. O sistema calcula o valor previsto.</li>
+<li><b>② Registrar recebimento:</b> quando o dinheiro entrar, clique em <b>+ parcela</b> na linha e informe o valor e o mês. Pode haver mais de uma parcela.</li>
+<li><b>③ Conciliação mensal:</b> mostra o que entrou por código e por mês, para comparar com o contracheque. Exporta em XLSX e PDF.</li>
+<li><b>④ Tabela de valores:</b> soldo e diária por posto. <b>AuxPRM, Delegado e Admin</b> alteram; o Auditor só consulta. Mudou o valor? Use <b>+ Nova vigência</b>. O lápis serve só para corrigir erro de digitação.</li></ol>
+<img src="img_prm/64_ged_lancar.png" alt="Lançar diária ou gratificação"><div class="fig">Lançamento: o valor aparece antes de salvar.</div>
+<img src="img_prm/65_ged_receb.png" alt="Registrar recebimento"><div class="fig">Cada código tem a sua linha, com o previsto e o recebido.</div>
+<div class="caixa azul"><b>Mudou o soldo?</b> Crie a nova vigência. Os lançamentos antigos guardam o valor da época e não são recalculados. Em viagem antiga, edite o lançamento e informe o soldo e a etapa daquela data.</div>
+<div class="caixa amar">A tabela tem um só valor de diária por posto. Se o destino tiver valor diferente, como uma capital, confira o previsto antes de usar.</div>
+
+<h3>4.11 Efetivo do PRM <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span></h3>
+<table><tr><th>Você quer</th><th>Faça</th></tr>
+<tr><td>Incluir um militar</td><td><b>Novo integrante</b>. Preencha posto, nome completo, função e rubrica. A rubrica não pode repetir entre os ativos</td></tr>
+<tr><td>Desligar</td><td>Edite e mude a situação para <b>INATIVO</b>. Depois, retire o acesso dele em Usuários</td></tr>
+<tr><td>Trocar o chefe</td><td>Cadastre ou edite o <b>novo</b> chefe primeiro. O sistema pergunta e ajusta o anterior sozinho</td></tr></table>
+<img class="s" src="img_prm/72_efetivo_novo.png" alt="Novo integrante"><div class="fig">Cadastro de um integrante do PRM.</div>
+<div class="caixa amar"><b>Trocou o chefe?</b> Os documentos passam a sair com o nome novo. Gere e assine de novo a Declaração de Desobrigado. O sistema não deixa inativar o único chefe ativo.</div>
+
+<h3>4.12 Usuários <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span></h3>
+<p>A liberação dos acessos está no item 1.4. Aqui está o dia a dia. No PRM Tipo IV, os usuários são só do Admin.</p>
+<table><tr><th>Você quer</th><th>Faça</th></tr>
+<tr><td>Criar um acesso</td><td><b>Novo usuário</b>. Informe o e-mail, o nome, o perfil e a função. A senha é gerada e enviada por e-mail</td></tr>
+<tr><td>A pessoa esqueceu a senha</td><td>Abra o usuário no lápis e use <b>Redefinir senha</b></td></tr>
+<tr><td>Mudar o perfil ou a função</td><td>Edite no lápis</td></tr>
+<tr><td>Trocar o e-mail</td><td>O e-mail é o login e não muda na edição. Crie um acesso novo e retire o antigo</td></tr>
+<tr><td>Retirar o acesso</td><td>Clique na lixeira. Só o login é apagado; os lançamentos e o histórico da pessoa ficam</td></tr></table>
+<img src="img_prm/74_ativos.png" alt="Usuários ativos"><div class="fig">Aba Ativos: quem já entrou no sistema.</div>
+<img class="m" src="img_prm/75_usuario_novo.png" alt="Novo usuário"><div class="fig">Com "Enviar o acesso agora" marcado, o e-mail sai ao salvar.</div>
+
+<h3>4.13 Cursos <span class="tag">AUXPRM</span> <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span></h3>
+<ol class="p"><li>Clique em <b>Novo Curso</b> e dê o nome.</li><li>Clique em <b>Inscrever</b> e marque os secretários. Quem já está inscrito não entra duas vezes.</li><li>Atualize a situação de cada um. O certificado fica guardado na inscrição.</li></ol>
+<img src="img_prm/68_cursos.png" alt="Gerenciar Cursos" style="max-width:72%;margin-left:auto;margin-right:auto"><div class="fig">Cada curso mostra aprovados e pendentes.</div>
+<table><tr><th>Você quer</th><th>Faça</th></tr>
+<tr><td>Fechar um curso que terminou</td><td><b>Encerrar</b>. Ele não recebe novas inscrições. Inscritos, certificados e relatórios continuam guardados, e dá para reabrir</td></tr>
+<tr><td>Remover um inscrito</td><td>Lixeira na linha dele. Quem concluiu ou tem certificado não pode ser removido: é histórico do secretário</td></tr>
+<tr><td>Excluir um curso criado por engano</td><td>A lixeira só aparece no curso <b>sem inscritos</b></td></tr></table>
+
+<h3>4.14 Explorador de Nuvem <span class="tag">AUXPRM</span> <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span></h3>
+<p>Mostra os arquivos guardados no Google Drive, separados em <b>gavetas</b>: mapas, documentos e fotos de secretários e prefeitos, certificados de cursos e modelos.</p>
+<ol class="p"><li>Escolha a gaveta. Em Mapas, escolha também o mês e o ano.</li><li>Clique em <b>Buscar</b>.</li><li>Abra, baixe ou exclua o arquivo.</li></ol>
+<img src="img_prm/69_nuvem.png" alt="Explorador de Nuvem" style="max-width:72%;margin-left:auto;margin-right:auto"><div class="fig">Escolha a gaveta e clique em Buscar.</div>
+<ul><li><b>Excluir</b> manda para a lixeira do Drive, de onde dá para recuperar por cerca de 30 dias.</li><li>Ao excluir um <b>mapa assinado</b>, a JSM precisa assinar e enviar outro. Veja antes o item 3.6.</li><li>O envio de arquivos por esta tela só funciona na gaveta <b>Modelos</b>.</li></ul>
+
+<h3>4.15 Termo de Posse do prefeito <span class="tag">TODOS DO PRM</span></h3>
+<p>O prefeito é o presidente da JSM. O <b>Termo de Posse</b> é o documento que registra a posse dele nessa função. O SWP preenche o modelo com os dados do cadastro e entrega o PDF pronto para imprimir e assinar.</p>
+<p><b>Quando usar:</b> depois da eleição municipal ou sempre que o prefeito mudar.</p>
+<ol class="p"><li>Em <b>Dados Cadastrais › Prefeitos</b>, confira nome, data da posse, endereço e timbre do município, e se o prefeito está <b>ATIVO</b>.</li>
+<li>Abra a aba <b>Termos Posse</b> e escolha a JSM.</li><li>Escolha o posto e o nome do Delegado que assina.</li><li>Clique em <b>Gerar Termo de Posse (PDF)</b>. O arquivo é baixado na hora e fica no histórico, logo abaixo.</li></ol>
+<img src="img_prm/76_posse.png" alt="Gerar Termo de Posse" style="max-width:78%;margin-left:auto;margin-right:auto"><div class="fig">Só aparecem as JSM com prefeito ATIVO.</div>
+<div class="caixa amar"><b>Saiu com dado errado?</b> Corrija no cadastro do prefeito e gere de novo. O posto e o nome são escolhidos em campos separados: confira se são da mesma pessoa. O Auditor gera o termo, mas não edita o cadastro.</div>
+
+<h3>4.16 Afastamentos <span class="tag">AUXPRM</span> <span class="tag">DELEGADO</span> <span class="tag">ADMIN</span></h3>
+<p>Registra férias, licenças, laudos e outras ausências dos secretários e auxiliares das JSM. Serve para o PRM saber quem está fora e quando volta. A responsabilidade de manter esta tela em dia é do <b>Auxiliar do Delegado do Sv Mil</b>.</p>
+<ol class="p"><li>Em <b>Dados Cadastrais › Afastamentos</b>, clique em <b>Novo Afastamento</b>.</li><li>Escolha a JSM e a pessoa. Só aparecem secretários e auxiliares <b>ATIVOS</b>.</li><li>Informe o tipo, o início e o número de dias. A data de apresentação é calculada.</li><li>Em <b>Observação/Publicação</b>, anote o documento. Clique em <b>Salvar</b>.</li></ol>
+<img src="img_prm/78_afast.png" alt="Afastamentos"><div class="fig">Clique no título da coluna para ordenar. A busca aceita JSM, nome, tipo e observação.</div>
+<img class="m" src="img_prm/79_afast_novo.png" alt="Novo afastamento" style="max-width:40%"><div class="fig">Cadastro de um afastamento.</div>
+<div class="caixa azul"><b>É um controle do PRM.</b> O registro não bloqueia o acesso do secretário, não avisa ninguém e não muda prazos. Se a JSM ficar sem ninguém, combine quem envia o 8129 e assina os mapas. Lançou errado? Edite ou <b>inative</b>. Nada é excluído.</div>
+
+<h2 id="p5" class="nova">Parte 5. Só para o Admin</h2>
+<div class="caixa verm"><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> <b>O que está nesta parte vale para o PRM inteiro.</b> Antes de mexer: faça um backup (5.5), escolha um horário sem uso e mude <b>uma coisa por vez</b>. Na dúvida, não mude: fale com o suporte.</div>
+<h3>5.1 Configurações</h3>
+<p>Em <b>Sistema › Configurações</b>. O ícone ao lado de cada campo explica para que ele serve.</p>
+<img src="img_prm/80_config.png" alt="Configurações"><div class="fig">Depois de alterar, clique em Salvar Parâmetros Globais, no fim do bloco.</div>
+<table><tr><th>Bloco</th><th>O que tem</th><th>Quando mexer</th></tr>
+<tr><td><b>Identificação</b></td><td>Região, PRM, cidade, e-mail, telefone e taxa militar</td><td>Na implantação e quando a <b>taxa militar</b> mudar</td></tr>
+<tr><td><b>Google Drive</b></td><td>Nomes das pastas</td><td><b>Não mexa.</b> Com outro nome, o sistema passa a usar outra pasta e não acha os arquivos antigos</td></tr>
+<tr><td><b>Templates</b></td><td>Modelos dos documentos</td><td>Quando o modelo mudar. Cole o endereço do novo documento e pressione Enter: o nome do arquivo precisa aparecer</td></tr>
+<tr><td><b>Recursos / PCA</b></td><td>UG, OM e dados do Cmt</td><td>Antes do primeiro PCA e na troca de comando</td></tr></table>
+
+<h3>5.2 Regras de negócio</h3>
+<p>São as regras de contagem: qual amparo gera CAM, CDI, CDSA e CI e em que mês cada certificado conta.</p>
+<img src="img_prm/81_regras.png" alt="Regras de negócio"><div class="fig">A tabela mostra o que vale hoje e o histórico de cada regra.</div>
+<div class="caixa verde"><b>Uma regra nunca é editada.</b> Você cria uma <b>nova vigência</b>, com o mês em que ela começa. Os meses anteriores não mudam.</div>
+<ol class="p"><li>Tenha em mãos a norma ou a orientação que mudou a regra.</li><li>Clique em <b>Nova vigência</b> e escolha a regra.</li><li>Escolha o novo valor na lista e o mês de início. Mês passado não é aceito. Se for o <b>mês atual</b>, o sistema avisa quantas JSM já têm mapa: prefira o mês seguinte.</li><li>Em <b>Motivo</b>, escreva o documento que manda mudar.</li><li>Clique em <b>Simular</b>, usando um mês já conferido, e compare com o 8135. Nada é gravado.</li><li>Se o resultado estiver certo, digite <b>CONFIRMO</b> e clique em <b>Gravar</b>.</li></ol>
+<img class="m" src="img_prm/82_regra_nova.png" alt="Nova vigência de regra" style="max-width:44%"><div class="fig">Simule sempre antes de gravar.</div>
+<div class="caixa verm"><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> Regra errada gera <b>mapa errado em todas as JSM</b>. Gravou errado? Não gere mapas e fale com o suporte.</div>
+
+<table><tr><th>A regra nova muda</th><th>A regra nova não muda</th></tr>
+<tr><td>Contagem de certificados no Dashboard, conferência com o 8135, Pró-Labore e CAM, CDI e CDSA do Mapa de Situação</td><td>Valores em R$, taxa militar, fatores, colunas de artigos do Mapa de Situação e PDF já gerado</td></tr></table>
+
+<h3>5.3 Modo da Aba Dados (manutenção)</h3>
+<img src="img_prm/83_modo.png" alt="Modo da aba dados"><div class="fig">O normal é estar escrito DUMB.</div>
+<table><tr><th>Modo</th><th>O que é</th></tr>
+<tr><td><b>DUMB</b> (normal)</td><td>O sistema calcula e grava a linha pronta. É mais rápido</td></tr>
+<tr><td><b>FÓRMULAS</b> (antigo)</td><td>A planilha volta a calcular com fórmulas. Fica mais pesada e lenta</td></tr></table>
+<div class="caixa verm"><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> <b>Deixe em DUMB.</b> O modo FÓRMULAS só serve para emergência, quando o cálculo do sistema falha e não há correção rápida. Use só com orientação do suporte e depois de um backup. A troca pede a palavra CONFIRMO.</div>
+<p>As 10 fórmulas ficam guardadas no próprio sistema, então o retorno funciona em qualquer PRM. As linhas já lançadas não mudam. Nunca troque esse modo digitando na planilha.</p>
+
+<h3>5.4 Ferramentas do sistema</h3>
+<img src="img_prm/84_ferramentas.png" alt="Ferramentas"><div class="fig">Nenhuma destas ferramentas faz parte da rotina.</div>
+<table><tr><th>Ferramenta</th><th>Para que serve</th><th>Quando não usar</th></tr>
+<tr><td><b>Repintar Toda Aba Dados</b></td><td>Refaz as cores das linhas na planilha. Não muda dados</td><td>Se as cores estão certas</td></tr>
+<tr><td><b>Limpar Espaços do RA</b></td><td>Tira espaços do início e do fim do RA, quando a busca não acha um RA que existe</td><td>Com secretários lançando: ela regrava a coluna inteira do RA</td></tr>
+<tr><td><b>Órfãos da sys_alistados</b></td><td>Remove da lista de alistados quem teve o lançamento indeferido ou apagado</td><td>Sem antes clicar em <b>Simular</b> e conferir os nomes</td></tr>
+<tr><td><b>Gerenciador de Backups</b></td><td>Cópias de segurança (5.5)</td><td>–</td></tr></table>
+
+<h3>5.5 Backups</h3>
+<img class="m" src="img_prm/85_backups.png" alt="Gerenciador de Backups" style="max-width:38%"><div class="fig">O painel mostra o espaço usado e os backups guardados.</div>
+<ul><li><b>Automático:</b> com o robô ligado, faz uma cópia todo sábado, por volta das 3h.</li><li><b>Manual:</b> clique em <b>Fazer Backup Manual Agora</b> antes de qualquer mudança grande.</li><li><b>Limpeza:</b> não há nada a fazer no dia a dia. O botão <b>Limpar arquivos antigos</b> só aparece neste painel quando o Drive passa de <b>85%</b> e existem cópias com mais de 2 meses. Os arquivos vão para a lixeira do Drive. Antes de limpar, confira se há um backup recente.</li></ul>
+<p>O backup copia a <b>planilha</b>. Os PDF e as fotos continuam só nas pastas do Drive.</p>
+<p><b>Precisa recuperar algum dado?</b> O sistema não tem botão de restaurar, de propósito: voltar a planilha inteira apaga tudo o que foi lançado depois da cópia.</p>
+<ol class="p"><li>Peça a todos que <b>parem de lançar</b>.</li><li>Clique em <b>Fazer Backup Manual Agora</b>, para guardar a situação atual, mesmo com erro.</li><li>Anote o que sumiu ou mudou, o RA ou a JSM, e a <b>data e a hora</b> em que percebeu.</li><li>Fale com o suporte. Ele compara com o backup e recupera <b>só o que se perdeu</b>.</li></ol>
+<div class="caixa verm"><svg width="17" height="17" viewBox="0 0 20 20" style="vertical-align:-3px" aria-label="Atenção"><circle cx="10" cy="10" r="10" fill="#dc2626"/><rect x="4" y="8" width="12" height="4" rx="1" fill="#fff"/></svg> <b>Nunca passe a usar a cópia no lugar da planilha.</b> O endereço do SWP continua ligado à planilha original, e as rotinas automáticas não vão junto com a cópia.</div>
+
+<h3>5.6 Segurança</h3>
+<ul><li><b>Um só Admin.</b> Para trocar, crie o novo antes de mudar o antigo.</li>
+<li><b>Saiu do PRM ou da JSM?</b> Marque INATIVO no cadastro e retire o acesso em Gerenciar Usuários.</li>
+<li><b>Senha é pessoal.</b> Não use o login de outra pessoa: o histórico registra tudo no nome dela.</li>
+<li><b>Planilha do SWP:</b> tem dados pessoais. Não compartilhe com quem não trabalha no PRM.</li></ul>
+
+<h2 id="p6">Perguntas frequentes</h2>
+<table><tr><th>Pergunta</th><th>Resposta</th></tr>
+<tr><td>O Delegado não vê um lançamento.</td><td>Ele só vê os <b>Auditados</b> das suas delegacias e do seu tipo. Confira se foi aprovado e em que delegacia está a JSM.</td></tr>
+<tr><td>Apareceu "sem delegacia".</td><td>A JSM não está ligada a uma delegacia ativa. Corrija em Dados Cadastrais › Delegacias.</td></tr>
+<tr><td>Outro auditor já assumiu.</td><td>O sistema pergunta antes de passar para você e registra a troca.</td></tr>
+<tr><td>Não consigo aprovar.</td><td>Há um aviso vermelho na linha. Resolva pelo item 2.2.</td></tr>
+<tr><td>O secretário quer mudar um lançamento.</td><td>Ele informa o RA e o dado certo ao PRM. O auditor corrige.</td></tr>
+<tr><td>O motivo não aparece na lista.</td><td>Pode estar inativo. Veja em Taxas, multas e amparos.</td></tr>
+<tr><td>O CR não contou no mapa.</td><td>Use "Isento de Pgto de <b>Taxa</b>", tipo CR, forma ISENTO, e confira se está Deferido.</td></tr>
+<tr><td>A JSM está sem internet.</td><td>O Admin usa <b>Liberar mapa sem código</b>, com justificativa. Vale para um envio.</td></tr></table>
+<footer>Sistema Web PRM (SWP) desenvolvido pelo Cap Tamiosso - Ch PRM 03/004</footer>
+</body></html>
