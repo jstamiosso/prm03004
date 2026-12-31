@@ -46,7 +46,7 @@
 <a class="pdfbtn" href="https://jstamiosso.github.io/prm03004/regras/guia_rapido_regras.pdf" target="_blank" rel="noopener" download title="Baixa a versão mais recente em PDF">⬇ Baixar PDF</a>
 <header>
   <h1>📗 Guia Rápido de Regras — Sistema Web PRM (SWP)</h1>
-  <p>SWP - Sistema Web PRM · para Secretários das JSM e equipe do PRM · versão de 30/12/2026 (rev. 15) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
+  <p>SWP - Sistema Web PRM · para Secretários das JSM e equipe do PRM · versão de 31/12/2026 (rev. 17) · Em dúvida, <b>antes de cobrar, consulte o PRM</b>.</p>
 </header>
 <main>
 <div class="busca"><input id="q" type="search" placeholder="🔎 Digite para procurar (ex.: analógico, extravio, EXAR, 46 anos, mapa)…"></div>
@@ -73,7 +73,7 @@
 <div class="card">
   <h3>Caminho de um lançamento</h3>
   <div class="fluxo"><span>Recebido</span>➜<span>Em Análise</span>➜<span>Auditado</span>➜<span>Deferido ✔</span></div>
-  <p class="nota">Pelo caminho pode virar <b>Pendente</b> (falta algo — o motivo aparece nas Observações para o secretário corrigir) ou <b>Indeferido</b>.</p>
+  <p class="nota">Pelo caminho pode virar <b>Pendente</b> (falta algo: o secretário lê o motivo nas Observações, confere e informa a correção ao PRM; <b>quem corrige é o auditor</b>) ou <b>Indeferido</b>.</p>
   <table>
     <tr><th>Quem</th><th>O que faz</th></tr>
     <tr><td><span class="tag sec">SECRETÁRIO</span></td><td>Atende, cobra no SERMIL, abre o processo e lança no SWP. Acompanha o status em tempo real.</td></tr>
@@ -269,6 +269,7 @@
   <tr><td>CAM + CDI no mesmo mês?</td><td>Vale o certificado: o CAM deixa de contar (aparece "CAM invalidado").</td></tr>
   <tr><td>Certificado com valor zero conta?</td><td><b>Sim</b> — é para isso que se lança com forma ISENTO (ex.: troca do analógico). No <b>CDI/CDSA</b> isento use <b>quantidade 1</b> e unitário <b>R$ 0,00</b>: conta 1 certificado e não soma valor financeiro.</td></tr>
   <tr><td>CR/CSM conta para o Del Of Mob?</td><td>Só pelo lançamento <b>Isento de Pgto de Taxa, Art 53</b>, Tipo CR/CSM, ISENTO. Emissão de certificado é <b>taxa</b>, não multa: com "Isento de <b>Multa</b>" o CR/CSM <b>não conta</b>. A quantidade fica 0.</td></tr>
+  <tr><td>Em que coluna do Mapa de Situação entra?</td><td>Na coluna do <b>artigo</b> do motivo. Desde o mapa de <b>dezembro/2026</b>, a taxa do <b>CDSA</b> conta na coluna dela, e o motivo sem coluna própria (Certificado de Isenção, multas da LMFDV, motivo novo) conta em <b>OUTROS</b>. Mapas anteriores não mudam.</td></tr>
   <tr><td>Valor histórico muda com a nova taxa?</td><td>Não. O lançamento guarda o valor da época.</td></tr>
 </table>
 
@@ -280,6 +281,8 @@
   <tr><td><b>Multa</b> idêntica no mesmo dia</td><td>⛔ Bloqueia</td><td>Multas legítimas em dias diferentes podem (3ª e 4ª falta).</td></tr>
   <tr><td>2º CDI/CDSA do RA no mês</td><td>⛔ Obriga converter para Art 53</td><td>Forma ISENTO. Se o cidadão já pagou: mantenha a forma e escreva "<b>Arrecadação cobrada incorretamente do cidadão.</b>" (sem devolução).</td></tr>
   <tr><td>Tipo não combina com o motivo</td><td>⚠️ Avisa</td><td>Clique em Corrigir. Se salvar assim, <b>não conta</b>.</td></tr>
+  <tr><td>Forma <b>ISENTO</b> com valor maior que zero</td><td>⛔ Não salva, não aprova e não defere</td><td>Não pagou: unitário R$ 0,00. Pagou: troque a forma para PIX, GRU ou CARTÃO.</td></tr>
+  <tr><td>Lançamento <b>Pendente</b> ou com erro</td><td>O secretário não edita</td><td><b>Quem corrige é o PRM.</b> O secretário lê o motivo, confere e informa ao PRM o RA e o que está certo. Não lance de novo.</td></tr>
   <tr><td>RA já tem lançamentos</td><td>🟧 Caixa laranja (qualquer JSM)</td><td>Só informa; prossiga se for lançamento diferente.</td></tr>
   <tr><td>Nome preenchido pelo RA</td><td>Automático</td><td><b>Confira com o documento</b>.</td></tr>
   <tr><td>Idade/falta fora da regra; 46+</td><td>⚠️ Só avisa</td><td>A cobrança já foi feita no SERMIL; confira e "lance mesmo assim" se correto.</td></tr>
@@ -314,6 +317,7 @@
 <h2 id="t8">8. Novidades recentes (resumo dos avisos)</h2>
 <table>
   <tr><th>Desde</th><th>Novidade</th></tr>
+  <tr><td>dez/2026 (2.26)</td><td>ISENTO não aceita valor; CDSA e OUTROS no Mapa de Situação de dezembro. PRM: Auditoria mostra todos os dados na linha, com "Corrigir agora" e "Devolver ao secretário"; tela <b>Taxas, multas e amparos</b> em Dados Cadastrais › Listas do Sistema (Admin, Delegado e AuxPRM): a lei mudou, inative o motivo e crie outro.</td></tr>
   <tr><td>dez/2026 (2.20.6)</td><td>Transferência de vinculação: a data de hoje é aceita a qualquer hora e a análise de cidadão vindo de fora do PRM funciona. Novo POP passo a passo em /manual/pop/.</td></tr>
   <tr><td>dez/2026 (2.20.5)</td><td>Manual e Guia em PDF para baixar (botão ⬇ Baixar PDF e página /manual/ no portal); ajuda de Usuários com o que cada perfil faz; verificador de assinatura com campo para digitar o código.</td></tr>
   <tr><td>dez/2026 (2.20.4)</td><td>Assistente com progresso, checklist de implantação, publicação guiada e 1º acesso com o e-mail já preenchido.</td></tr>
@@ -338,7 +342,7 @@
   </ul>
 </div>
 
-<p class="nota">Fontes: Registro de Regras de Negócio do SWP (R01–R64), Manual do Secretário V2.25.1, casos confirmados pelo Chefe do PRM (05/11/2026) e avisos/novidades publicados no sistema. Valores em "×" = múltiplos da taxa militar vigente no trimestre.</p>
+<p class="nota">Fontes: Registro de Regras de Negócio do SWP (R01–R67), Manual do Secretário V2.26.0, casos confirmados pelo Chefe do PRM (05/11/2026) e avisos/novidades publicados no sistema. Valores em "×" = múltiplos da taxa militar vigente no trimestre.</p>
 </main>
 <p style="margin-top:22px;padding-top:8px;border-top:1px solid #d1d5db;font-size:12px;color:#6b7280;text-align:center">Sistema Web PRM (SWP) desenvolvido pelo Cap Tamiosso - Ch PRM 03/004</p>
 <script>
